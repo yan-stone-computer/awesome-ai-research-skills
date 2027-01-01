@@ -15,3 +15,10 @@
 | [Deep-Research-skills](https://github.com/Weizhena/Deep-Research-skills) | `6ce38f60e3f8b22502c29873f96503a4e0c5addb` | MIT |
 
 本插件的合并结构只负责路由和评审，不改变源项目对科学判断、外部服务授权或投稿责任的边界。包含 CC BY-NC 内容的版本不得用于商业再分发。
+
+## 3.2 writing and figure sources
+
+- [AgentFigureGallery](https://github.com/Dsadd4/AgentFigureGallery/tree/53fbfa2c566bcf577fc7944184709a0f8b798e71) · [MIT](assets/gallery/LICENSE). The local index extracts identifiers, categories, repository names and nullable scores from the minimal pack. Image rights remain with their owners.
+- [ARIS FigureSpec](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/a8fa389fc7a5b92c9c65cb59401f3baa89ee60a0/skills/figure-spec/scripts/figure_renderer.py) · [MIT](sources/figure-spec/LICENSE). The adapted renderer retains JSON validation and SVG export, removes browser and preview dependencies, corrects ellipse intersections, improves subtitle contrast and protects existing files.
+- [Visio Image Rebuilder](https://github.com/pengjunchi0/codex-visio-paper-figure-skill/tree/bd6e7d22c2494b17cd13c8e1b17afb3567e4a7f6) · [MIT](sources/visio/LICENSE). The bundled reconstruction guide covers panel calibration and native objects. COM automation scripts are not bundled.
+- [Writing methods and pinned references](references/studio.md) document the editorial synthesis.

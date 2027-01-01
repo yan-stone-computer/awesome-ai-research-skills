@@ -5,6 +5,8 @@ description: 统计分析与结果归因。用于分析原始结果、检查统�
 
 # 统计分析与结果归因
 
+润色与去 AI 味遵守[保义润色](../academic-humanizer/SKILL.md)，保留原意、数据和结论强度。只有评审先指出问题且原始证据核实后，才可按[更正流程](../../references/studio.md#correction)另存新版本。图表走[现有绘图技能与视觉复核](../academic-figures/SKILL.md)。
+
 生成文档时，表格默认使用[三线表](../../references/document-tables.md)，只保留顶线、表头下横线和底线。用户指定其他格式或模板时按其要求执行。
 
 先从单个样本还原分子、分母和预处理路径，再核对完整汇总。对等权配对运行使用[独立重算](../../references/project-routes.md)。将结论和相关原始文件加入[证据检查](../../references/verification.md#trace)。

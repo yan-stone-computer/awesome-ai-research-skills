@@ -1,6 +1,6 @@
 interface:
   display_name: "Awesome AI Research Skills"
-  short_description: "Evidence-first STEM research and paper workflow"
+  short_description: "科研代码复核、实验复现、保义润色与图表审计"
   icon_small: "./assets/aletheia-mark.svg"
   icon_large: "./assets/aletheia-mark.svg"
   brand_color: "#17324D"

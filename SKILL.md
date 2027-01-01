@@ -1,6 +1,6 @@
 ---
 name: awesome-ai-research-skills
-description: Evidence-first STEM research workflow for scoping questions, reviewing literature, designing and running reproducible experiments, analyzing results, writing papers, checking citations, cross-reviewing claims, revising manuscripts, and maintaining research state. Use for academic or engineering research that needs traceable evidence and explicit uncertainty, not for non-research writing or unsupported scientific claims.
+description: Evidence-first STEM research workflow for scoping questions, reviewing literature, designing and running reproducible experiments, analyzing results, editing Chinese and English manuscripts without changing meaning or data, selecting existing figure skills for Vision and Visio, writing papers, checking citations, cross-reviewing claims, revising manuscripts, and maintaining research state. Use for academic or engineering research that needs traceable evidence and explicit uncertainty, not for non-research writing or unsupported scientific claims.
 metadata:
   short-description: Evidence-first STEM research and paper workflow
 ---
@@ -12,6 +12,8 @@ Organize research as `FRAME → BUILD → COMMUNICATE → CHALLENGE`. The outcom
 For research code, notebooks, experiment settings and computed claims, run [research-code-review](skills/research-code-review/SKILL.md) before accepting results. Require AI review, complementary checks from different projects and independent numerical evidence. Keep affected claims pending on incomplete coverage.
 
 Default to [three-line tables](references/document-tables.md) in generated documents. Use only top, header-bottom and bottom rules, without vertical or body grid lines. Follow any format or template the user specifies.
+
+For manuscript edits, use [academic-humanizer](skills/academic-humanizer/SKILL.md). Preserve meaning and data. Only a specific review finding verified against original evidence may open a [separate correction](references/studio.md#correction). Keep the source intact. For figures reuse existing tools through [academic-figures](skills/academic-figures/SKILL.md). See [local MCP tools](references/studio.md).
 
 ## Start from the available evidence
 
@@ -41,6 +43,7 @@ Choose one primary capability for the current stage. Load a second capability on
 | Audit research code and data splits | [skills/research-code-review/SKILL.md](skills/research-code-review/SKILL.md) |
 | Analyze results, uncertainty, or attribution | [skills/results-statistics/SKILL.md](skills/results-statistics/SKILL.md) |
 | Create or audit research figures | [skills/academic-figures/SKILL.md](skills/academic-figures/SKILL.md) |
+| 保义润色、去 AI 味、Humanizer 与 AIGCkiller | [academic-humanizer](skills/academic-humanizer/SKILL.md) |
 | Draft or revise paper sections | [skills/manuscript-craft/SKILL.md](skills/manuscript-craft/SKILL.md) |
 | Verify citations and DOI/claim consistency | [skills/citation-integrity/SKILL.md](skills/citation-integrity/SKILL.md) |
 | Perform adversarial or cross-model review | [skills/adversarial-review/SKILL.md](skills/adversarial-review/SKILL.md) |

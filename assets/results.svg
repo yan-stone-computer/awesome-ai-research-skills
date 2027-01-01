@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="540" viewBox="0 0 1180 540"><title>五台设备的配对延迟和差值（模拟）</title><g font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="1180" height="540" fill="#FAFAF6"/>
+<text x="48" y="49" font-size="18" fill="#11685F" font-weight="700" text-anchor="start" letter-spacing="2.6">FIG. 02     /     PAIRED OBSERVATIONS</text>
+<text x="1132" y="49" font-size="17" fill="#516768" font-weight="500" text-anchor="end" letter-spacing="2.6">SYNTHETIC DATA     ·     n = 5</text>
+<path d="M48 70 L1132 70" stroke="#153B3C" stroke-width="1.6" />
+<text x="48" y="118" font-size="28" fill="#AD452B" font-weight="700" text-anchor="start" >a</text>
+<text x="86" y="118" font-size="25" fill="#153B3C" font-weight="700" text-anchor="start" >设备延迟  (ms)</text>
+<text x="613" y="118" font-size="28" fill="#AD452B" font-weight="700" text-anchor="start" >b</text>
+<text x="651" y="118" font-size="25" fill="#153B3C" font-weight="700" text-anchor="start" >配对差值  (候选 − 基线，ms)</text>
+<path d="M134 157 L134 404" stroke="#AD452B" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="134" y="436" font-size="20" fill="#516768" font-weight="400" text-anchor="middle" >15</text>
+<path d="M226 157 L226 404" stroke="#C9D5CE" stroke-width="1.5" />
+<text x="226" y="436" font-size="20" fill="#516768" font-weight="400" text-anchor="middle" >17</text>
+<path d="M318 157 L318 404" stroke="#C9D5CE" stroke-width="1.5" />
+<text x="318" y="436" font-size="20" fill="#516768" font-weight="400" text-anchor="middle" >19</text>
+<path d="M410 157 L410 404" stroke="#C9D5CE" stroke-width="1.5" />
+<text x="410" y="436" font-size="20" fill="#516768" font-weight="400" text-anchor="middle" >21</text>
+<path d="M502 157 L502 404" stroke="#C9D5CE" stroke-width="1.5" />
+<text x="502" y="436" font-size="20" fill="#516768" font-weight="400" text-anchor="middle" >23</text>
+<path d="M730 157 L730 404" stroke="#C9D5CE" stroke-width="1.5" />
+<text x="730" y="436" font-size="20" fill="#516768" font-weight="400" text-anchor="middle" >−3</text>
+<path d="M806 157 L806 404" stroke="#C9D5CE" stroke-width="1.5" />
+<text x="806" y="436" font-size="20" fill="#516768" font-weight="400" text-anchor="middle" >−2</text>
+<path d="M882 157 L882 404" stroke="#C9D5CE" stroke-width="1.5" />
+<text x="882" y="436" font-size="20" fill="#516768" font-weight="400" text-anchor="middle" >−1</text>
+<path d="M958 157 L958 404" stroke="#153B3C" stroke-width="2" />
+<text x="958" y="436" font-size="20" fill="#516768" font-weight="400" text-anchor="middle" >0</text>
+<path d="M1034 157 L1034 404" stroke="#C9D5CE" stroke-width="1.5" />
+<text x="1034" y="436" font-size="20" fill="#516768" font-weight="400" text-anchor="middle" >1</text>
+<text x="67" y="187" font-size="21" fill="#153B3C" font-weight="600" text-anchor="start" >A</text>
+<text x="634" y="187" font-size="21" fill="#153B3C" font-weight="600" text-anchor="start" >A</text>
+<path d="M318 180 L226 180" stroke="#516768" stroke-width="2.5" />
+<circle cx="318" cy="180" r="7" fill="#FAFAF6" stroke="#153B3C" stroke-width="2.5"/>
+<rect x="219" y="173" width="14" height="14" fill="#11685F"/>
+<path d="M958 180 L806 180" stroke="#11685F" stroke-width="3" />
+<circle cx="806" cy="180" r="7" fill="#11685F" stroke="#11685F" stroke-width="1"/>
+<text x="1113" y="187" font-size="21" fill="#11685F" font-weight="600" text-anchor="end" >−2</text>
+<text x="67" y="237" font-size="21" fill="#153B3C" font-weight="600" text-anchor="start" >B</text>
+<text x="634" y="237" font-size="21" fill="#153B3C" font-weight="600" text-anchor="start" >B</text>
+<path d="M456 230 L318 230" stroke="#516768" stroke-width="2.5" />
+<circle cx="456" cy="230" r="7" fill="#FAFAF6" stroke="#153B3C" stroke-width="2.5"/>
+<rect x="311" y="223" width="14" height="14" fill="#11685F"/>
+<path d="M958 230 L730 230" stroke="#11685F" stroke-width="3" />
+<circle cx="730" cy="230" r="7" fill="#11685F" stroke="#11685F" stroke-width="1"/>
+<text x="1113" y="237" font-size="21" fill="#11685F" font-weight="600" text-anchor="end" >−3</text>
+<text x="67" y="287" font-size="21" fill="#153B3C" font-weight="600" text-anchor="start" >C</text>
+<text x="634" y="287" font-size="21" fill="#153B3C" font-weight="600" text-anchor="start" >C</text>
+<path d="M226 280 L272 280" stroke="#516768" stroke-width="2.5" />
+<circle cx="226" cy="280" r="7" fill="#FAFAF6" stroke="#153B3C" stroke-width="2.5"/>
+<rect x="265" y="273" width="14" height="14" fill="#11685F"/>
+<path d="M958 280 L1034 280" stroke="#AD452B" stroke-width="3" />
+<circle cx="1034" cy="280" r="7" fill="#AD452B" stroke="#AD452B" stroke-width="1"/>
+<text x="1113" y="287" font-size="21" fill="#AD452B" font-weight="600" text-anchor="end" >+1</text>
+<text x="67" y="337" font-size="21" fill="#153B3C" font-weight="600" text-anchor="start" >D</text>
+<text x="634" y="337" font-size="21" fill="#153B3C" font-weight="600" text-anchor="start" >D</text>
+<path d="M364 330 L272 330" stroke="#516768" stroke-width="2.5" />
+<circle cx="364" cy="330" r="7" fill="#FAFAF6" stroke="#153B3C" stroke-width="2.5"/>
+<rect x="265" y="323" width="14" height="14" fill="#11685F"/>
+<path d="M958 330 L806 330" stroke="#11685F" stroke-width="3" />
+<circle cx="806" cy="330" r="7" fill="#11685F" stroke="#11685F" stroke-width="1"/>
+<text x="1113" y="337" font-size="21" fill="#11685F" font-weight="600" text-anchor="end" >−2</text>
+<text x="67" y="387" font-size="21" fill="#153B3C" font-weight="600" text-anchor="start" >E</text>
+<text x="634" y="387" font-size="21" fill="#153B3C" font-weight="600" text-anchor="start" >E</text>
+<path d="M502 380 L364 380" stroke="#516768" stroke-width="2.5" />
+<circle cx="502" cy="380" r="7" fill="#FAFAF6" stroke="#153B3C" stroke-width="2.5"/>
+<rect x="357" y="373" width="14" height="14" fill="#11685F"/>
+<path d="M958 380 L730 380" stroke="#11685F" stroke-width="3" />
+<circle cx="730" cy="380" r="7" fill="#11685F" stroke="#11685F" stroke-width="1"/>
+<text x="1113" y="387" font-size="21" fill="#11685F" font-weight="600" text-anchor="end" >−3</text>
+<circle cx="65" cy="487" r="7" fill="#FAFAF6" stroke="#153B3C" stroke-width="2.5"/>
+<text x="83" y="494" font-size="20" fill="#153B3C" font-weight="400" text-anchor="start" >基线</text>
+<rect x="163" y="480" width="14" height="14" fill="#11685F"/>
+<text x="189" y="494" font-size="20" fill="#153B3C" font-weight="400" text-anchor="start" >候选</text>
+<path d="M280 487 L319 487" stroke="#AD452B" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="332" y="494" font-size="20" fill="#153B3C" font-weight="400" text-anchor="start" >目标 15 ms</text>
+<text x="631" y="494" font-size="22" fill="#11685F" font-weight="700" text-anchor="start" >平均差值  −1.8 ms</text>
+<text x="1114" y="494" font-size="20" fill="#AD452B" font-weight="600" text-anchor="end" >C 变慢了 1 ms</text>
+</g></svg>

@@ -5,6 +5,8 @@ description: Awesome AI Research Skills 总控。用于启动、续跑或跨阶�
 
 # Awesome AI Research Skills 总控
 
+润色与去 AI 味遵守[保义润色](../academic-humanizer/SKILL.md)，保留原意、数据和结论强度。只有评审先指出问题且原始证据核实后，才可按[更正流程](../../references/studio.md#correction)另存新版本。图表走[现有绘图技能与视觉复核](../academic-figures/SKILL.md)。
+
 生成文档时，表格默认使用[三线表](../../references/document-tables.md)，只保留顶线、表头下横线和底线。用户指定其他格式或模板时按其要求执行。
 
 先查已有交付物，直接进入最早缺证的步骤。按[上游方法对照](../../references/method-updates.md)组合互补做法。文献用题录和原文定位，实验先核对划分，交付前检查证据是否更新。
@@ -61,7 +63,8 @@ description: Awesome AI Research Skills 总控。用于启动、续跑或跨阶�
 | 假设到实验协议 | `experiment-protocol` |
 | GPU/AI 实验执行 | `experiment-operations` |
 | 统计、误差、结果归因 | `results-statistics` |
-| 数据图、机制图、视觉审计 | `academic-figures` |
+| Humanizer、去 AI 味、保义润色 | [academic-humanizer](../academic-humanizer/SKILL.md) |
+| 数据图、机制图、Vision、Visio、视觉审计 | `academic-figures` |
 | 论文叙事、章节与编译 | `manuscript-craft` |
 | 引用、DOI 与完整性 | `citation-integrity` |
 | 交叉审稿与第一性原理反驳 | `adversarial-review` |

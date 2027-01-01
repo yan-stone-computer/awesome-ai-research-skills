@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 498" width="1180" height="498" font-family="Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif">
+  <rect width="1180" height="498" fill="#F6F6EF"/>
+  <defs>
+    <marker id="arrow-default" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#555555"/>
+    </marker>
+    <marker id="arrow-c0" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#11685F"/>
+    </marker>
+    <marker id="arrow-c1" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#B74C2E"/>
+    </marker>
+  </defs>
+  <path d="M 158.0,238.0 L 158.0,303.0" stroke="#11685F" stroke-width="2" fill="none" marker-end="url(#arrow-c0)" stroke-dasharray="8,4"/>
+  <path d="M 271.0,181.0 L 333.0,181.0" stroke="#11685F" stroke-width="2" fill="none" marker-end="url(#arrow-c0)"/>
+  <path d="M 446.0,238.0 L 446.0,303.0" stroke="#11685F" stroke-width="2" fill="none" marker-end="url(#arrow-c0)" stroke-dasharray="8,4"/>
+  <path d="M 559.0,181.0 L 621.0,181.0" stroke="#11685F" stroke-width="2" fill="none" marker-end="url(#arrow-c0)"/>
+  <path d="M 734.0,238.0 L 734.0,303.0" stroke="#11685F" stroke-width="2" fill="none" marker-end="url(#arrow-c0)" stroke-dasharray="8,4"/>
+  <path d="M 847.0,181.0 L 909.0,181.0" stroke="#11685F" stroke-width="2" fill="none" marker-end="url(#arrow-c0)"/>
+  <path d="M 1022.0,238.0 L 1022.0,303.0" stroke="#11685F" stroke-width="2" fill="none" marker-end="url(#arrow-c0)" stroke-dasharray="8,4"/>
+  <rect x="45.0" y="124.0" width="226.0" height="114.0" fill="#E2F1EA" stroke="#11685F" stroke-width="2" rx="8"/>
+  <text x="158.0" y="176.6" font-size="23" fill="#123939" text-anchor="middle" font-weight="bold">研究问题</text>
+  <text x="158.0" y="201.6" font-size="20" fill="#405756" text-anchor="middle">反例与检索记录</text>
+  <rect x="45.0" y="303.0" width="226.0" height="64.0" fill="#153C3B" stroke="#153C3B" stroke-width="2" rx="8"/>
+  <text x="158.0" y="341.6" font-size="19" fill="#FFFFFF" text-anchor="middle" font-weight="bold">问题与证据缺口</text>
+  <rect x="333.0" y="124.0" width="226.0" height="114.0" fill="#E2F1EA" stroke="#11685F" stroke-width="2" rx="8"/>
+  <text x="446.0" y="176.6" font-size="23" fill="#123939" text-anchor="middle" font-weight="bold">实验复现</text>
+  <text x="446.0" y="201.6" font-size="20" fill="#405756" text-anchor="middle">代码与原始数据</text>
+  <rect x="333.0" y="303.0" width="226.0" height="64.0" fill="#153C3B" stroke="#153C3B" stroke-width="2" rx="8"/>
+  <text x="446.0" y="341.6" font-size="19" fill="#FFFFFF" text-anchor="middle" font-weight="bold">数据划分与复算</text>
+  <rect x="621.0" y="124.0" width="226.0" height="114.0" fill="#E2F1EA" stroke="#11685F" stroke-width="2" rx="8"/>
+  <text x="734.0" y="176.6" font-size="23" fill="#123939" text-anchor="middle" font-weight="bold">写作与绘图</text>
+  <text x="734.0" y="201.6" font-size="20" fill="#405756" text-anchor="middle">图表与引文定位</text>
+  <rect x="621.0" y="303.0" width="226.0" height="64.0" fill="#153C3B" stroke="#153C3B" stroke-width="2" rx="8"/>
+  <text x="734.0" y="341.6" font-size="19" fill="#FFFFFF" text-anchor="middle" font-weight="bold">原意与数字核对</text>
+  <rect x="909.0" y="124.0" width="226.0" height="114.0" fill="#FFE8D8" stroke="#B74C2E" stroke-width="2" rx="8"/>
+  <text x="1022.0" y="176.6" font-size="23" fill="#123939" text-anchor="middle" font-weight="bold">独立评审</text>
+  <text x="1022.0" y="201.6" font-size="20" fill="#405756" text-anchor="middle">问题与复验记录</text>
+  <rect x="909.0" y="303.0" width="226.0" height="64.0" fill="#153C3B" stroke="#153C3B" stroke-width="2" rx="8"/>
+  <text x="1022.0" y="341.6" font-size="19" fill="#FFFFFF" text-anchor="middle" font-weight="bold">定位受影响主张</text>
+  <text x="158.0" y="94.0" font-size="18" fill="#11685F" text-anchor="middle">01   FRAME</text>
+  <text x="446.0" y="94.0" font-size="18" fill="#11685F" text-anchor="middle">02   BUILD</text>
+  <text x="734.0" y="94.0" font-size="18" fill="#11685F" text-anchor="middle">03   COMMUNICATE</text>
+  <text x="1022.0" y="94.0" font-size="18" fill="#11685F" text-anchor="middle">04   CHALLENGE</text>
+  <text x="590.0" y="444.0" font-size="22" fill="#103E39" text-anchor="middle">EVIDENCE LEDGER     /     证据账本贯穿各阶段，修正后回查关联的图、表和正文</text>
+</svg>

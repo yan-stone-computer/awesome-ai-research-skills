@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="388" viewBox="0 0 1180 388"><title>模拟延迟的三线表</title><g font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="1180" height="388" fill="#FAFAF6"/>
+<text x="48" y="49" font-size="18" fill="#11685F" font-weight="700" text-anchor="start" letter-spacing="2.6">TABLE 01     /     LATENCY</text>
+<text x="1132" y="49" font-size="17" fill="#516768" font-weight="500" text-anchor="end" letter-spacing="2.6">SYNTHETIC DATA     ·     ms</text>
+<path d="M48 70 L1132 70" stroke="#153B3C" stroke-width="1.6" />
+<path d="M70 108 L1110 108" stroke="#153B3C" stroke-width="3" />
+<path d="M70 165 L1110 165" stroke="#153B3C" stroke-width="1.5" />
+<path d="M70 292 L1110 292" stroke="#153B3C" stroke-width="3" />
+<text x="84" y="144" font-size="24" fill="#153B3C" font-weight="700" text-anchor="start" >模型</text>
+<text x="485" y="144" font-size="24" fill="#153B3C" font-weight="700" text-anchor="end" >设备数</text>
+<text x="766" y="144" font-size="24" fill="#153B3C" font-weight="700" text-anchor="end" >平均延迟 (ms)</text>
+<text x="1093" y="144" font-size="24" fill="#153B3C" font-weight="700" text-anchor="end" >与目标之差 (ms)</text>
+<text x="84" y="205" font-size="24" fill="#153B3C" font-weight="400" text-anchor="start" >基线</text>
+<text x="485" y="205" font-size="24" fill="#153B3C" font-weight="400" text-anchor="end" >5</text>
+<text x="766" y="205" font-size="24" fill="#153B3C" font-weight="400" text-anchor="end" >20.2</text>
+<text x="1093" y="205" font-size="24" fill="#153B3C" font-weight="400" text-anchor="end" >+5.2</text>
+<text x="84" y="266" font-size="24" fill="#153B3C" font-weight="400" text-anchor="start" >候选</text>
+<text x="485" y="266" font-size="24" fill="#153B3C" font-weight="400" text-anchor="end" >5</text>
+<text x="766" y="266" font-size="24" fill="#153B3C" font-weight="400" text-anchor="end" >18.4</text>
+<text x="1093" y="266" font-size="24" fill="#153B3C" font-weight="400" text-anchor="end" >+3.4</text>
+<text x="70" y="348" font-size="21" fill="#516768" font-weight="400" text-anchor="start" >注    每台设备等权。差值为平均延迟减去 15 ms，正值表示超出目标。</text>
+</g></svg>

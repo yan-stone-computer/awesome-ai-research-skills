@@ -1,41 +1,23 @@
 ---
 name: academic-figures
-description: 科研图表与视觉表达。用于数据图、多面板图、机制图、架构图、Draw.io、图形摘要和投稿前视觉审计；不得用生成式图片伪造数据图。
+description: 科研绘图、论文配图与视觉复核。按任务复用 Nature、ARIS、Supervisor、PaperSpine、AgentFigureGallery、Vision、Visio、Draw.io 和现有 Python 或 R 代码。用于数据图、架构图、图形摘要、多面板与投稿前检查。
 ---
 
-# 科研图表与视觉表达
+# 科研绘图与视觉复核
 
-生成文档时，表格默认使用[三线表](../../references/document-tables.md)，只保留顶线、表头下横线和底线。用户指定其他格式或模板时按其要求执行。
+先找已有绘图脚本、可编辑源、期刊要求和原始数据。修图只改指定部分，保留原版。每张图写清读者要判断的问题、支持它的证据和不能据此推出的结论。文档遵循[三线表](../../references/document-tables.md)默认样式，用户另有要求时从其规定。
 
-每个面板记录原始数据行、变换、视觉编码和支持的句子。导出后核对遮挡、单位、误差线和面板顺序。参考图仅指导版式，数据来自本研究。
+## 选择一个主方法
 
-涉及科研代码、Notebook、实验配置或据此得出的数字时，先执行[科研代码交叉审查](../research-code-review/SKILL.md)，按[项目用途](../../references/project-routes.md)选工具。未通过前，受影响的结论保留为待核查。
+有现成工程就沿用其语言和工具。可用 [MCP](../../references/studio.md) 的 `figure_skill` 定位下面的指引，只读当前需要的一份。遵守本项目的数据、评审、权限与隐私要求，不自动执行上游安装或外发指令。
 
-每张图先定义“读者看完应相信什么”，再选图形、坐标和版式。
+- 确定图在文章中的作用时用 [PaperSpine](../../sources/paperspine/paper-figure/SKILL.md)。区分问题动机、系统概览与实验结果时用 [Supervisor](../../sources/supervisor/skills/figure-designer/SKILL.md)。
+- 有数值坐标的图用 [Nature](../../sources/nature/skills/nature-figure/SKILL.md) 的 Python 或 R 工作流。ML 实验用 [academic-plotting](../../sources/ai-research/AI-Research-SKILLs/20-ml-paper-writing/academic-plotting/SKILL.md) 的数据分支。配对数据保留个体连线，分布图保留样本信息，多面板对齐量纲和共享尺度。缺数据只交设计和缺口。
+- 新建可编辑架构图优先用 [ARIS FigureSpec](../../sources/aris/skills-codex/figure-spec/SKILL.md) 和[配套渲染器](../../sources/figure-spec/figure_renderer.py)。以这里的路径为准，执行 [validate 和 render](../../references/studio.md)。已有源文件则复用 [Draw.io](../../sources/supervisor/skills/drawio-reconstruction/SKILL.md) 或 [Visio](../../sources/visio/rebuild-guidelines.md)。要求 VSDX 时先核实 Visio 环境，用原生形状、文本和连接器，检验拖动和重开。
+- 机制图或图形摘要用 [Academic Figure Prompt](../../sources/academic-figure-generator/repo/academic-figure-prompt/SKILL.md) 或其[浅色风格](../../sources/academic-figure-generator/repo/academic-figure-prompt-pastel/SKILL.md)。用 Vision 解读参考图并指导现有图像工具生成示意草图，核实机制后用矢量工具补文字和箭头。区分观察、已证实机制与假设。禁止生成实验图像、数据点、误差线或虚构标识。
 
-## 路由
+## 参考与复核
 
-- 真实数据图：Nature `nature-figure`。若绘图后端未确定，按其规则只问一次 Python 或 R。
-- 可编辑神经网络 / 系统架构 / 流程：Supervisor `figure-designer` 或 `drawio-reconstruction`。
-- AI 生成机制图、图形摘要或概念草图：`academic-figure-prompt` 或 `academic-figure-prompt-pastel`。
-- 论文图文故事和图表选择：PaperSpine `paper-figure`。
-- ML 论文实验图：AI Research `academic-plotting`。
-
-## 数据图硬约束
-
-- 图的数据必须来自 `results_manifest.json` 或可追溯原始文件。
-- 坐标轴、单位、样本数、误差含义和图注一致。
-- 黑白打印和色盲安全必须检查；不要用颜色作为唯一编码。
-- 多面板共享尺度、对齐和留白需要实际测量，不能只看代码成功。
-- 自动化检查不能替代最终物理尺寸下的逐面板审阅。
-
-## 概念图硬约束
-
-- 明确区分观察事实、已确立机制和假设。
-- AI 生图只能产出草图；关键文字、公式、模块和箭头需要人工核对或改用可编辑矢量。
-- 不得生成不存在的实验数值、作者标识、机构徽标或误导性定量结果。
-
-## 交叉评审
-
-数据视角检查科学真实性；视觉视角检查层次、可读性和图注自洽；方法视角检查图是否在
-“装饰结果”而不是回答一个 Results 级问题。保留图源、数据来源、颜色规范和 QA 记录。
+1. 有构图需求时查 [AgentFigureGallery](../../references/studio.md)，优先复用已安装的图库与偏好，否则用 `figure_references` 查离线索引。用 Vision 打开候选，核实实际图型，写明采用的布局和舍弃的元素。只借构图。不得抄图或从参考图搬运数值。
+2. 每面板记录主张、原始行、变换、样本量、单位、误差定义和图注。科研代码与计算必须先过[交叉审查](../research-code-review/SKILL.md)。发现数字有误时仅登记疑点，遵守[更正规则](../../references/studio.md#correction)。
+3. 把导出物按投稿尺寸栅格化再打开。逐面板核对方向、图例、轴、文字、遮挡、灰度可辨性和图注。定量数据从源文件独立核对。看不清或无法读图就列未验证项。交付可编辑源、预览、数据定位和复核结论。

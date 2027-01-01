@@ -5,6 +5,8 @@ description: 论文架构与写作。用于从证据搭叙事、拟大纲、写 
 
 # 论文架构与写作
 
+润色与去 AI 味遵守[保义润色](../academic-humanizer/SKILL.md)，保留原意、数据和结论强度。只有评审先指出问题且原始证据核实后，才可按[更正流程](../../references/studio.md#correction)另存新版本。图表走[现有绘图技能与视觉复核](../academic-figures/SKILL.md)。
+
 生成文档时，表格默认使用[三线表](../../references/document-tables.md)，只保留顶线、表头下横线和底线。用户指定其他格式或模板时按其要求执行。
 
 按段列出主张、证据和适用范围。范文只指导组织方式。提交前用[证据检查](../../references/verification.md#trace)找出已失效的数据引用，再回到图、表、摘要逐一复验。
@@ -19,7 +21,7 @@ description: 论文架构与写作。用于从证据搭叙事、拟大纲、写 
 2. ML/CV/NLP 段落结构和审稿人阅读路径：Research Paper Writing。
 3. 顶会 ML / Systems 投稿结构：AI Research `ml-paper-writing` 或 `systems-paper-writing`。
 4. 证据不足、需要重建论证：Nature `nature-writing`。
-5. 已有草稿的保义润色：Nature `nature-polishing` 或 Supervisor `paper-polish`。
+5. 已有草稿先走 `academic-humanizer`，再按需要参考 Nature `nature-polishing` 或 Supervisor `paper-polish`。
 6. ARS 的结构化论文模式与阶段流程：`ars/academic-paper/WORKFLOW.md`。
 7. 引用键与参考文献库：Zotero connector；先查本地库，再核验关键条目。
 8. LaTeX 编译：先运行 `latex-doctor`，再运行 `latex-compile`；详见

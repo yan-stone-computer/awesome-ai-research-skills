@@ -1,209 +1,95 @@
-<p align="center">
-  <img src="assets/aletheia-mark.svg" width="120" alt="Awesome AI Research Skills">
-</p>
+![Awesome AI Research Skills · 从实验记录到论文结论](assets/cover.svg)
 
-<h1 align="center">Awesome AI Research Skills</h1>
+# Awesome AI Research Skills
 
-<p align="center">
-  <strong>从选题到论文，让每个计算结果都经得起代码审查和独立复算。</strong>
-</p>
+**一项实验的平均延迟下降了，能否写成“所有设备都更快”？**
 
-<p align="center">
-  <a href="#安装"><img src="https://img.shields.io/badge/Codex-Skill-17324D" alt="Codex Skill"></a>
-  <a href="SKILL.md"><img src="https://img.shields.io/badge/Capabilities-15-B84A3A" alt="15 capabilities"></a>
-  <a href="THIRD_PARTY_NOTICES.md"><img src="https://img.shields.io/badge/License-Mixed-C58A2B" alt="Mixed license"></a>
-  <a href="https://github.com/yan-stone-computer/awesome-ai-research-skills"><img src="https://img.shields.io/badge/GitHub-Repository-24292F" alt="GitHub"></a>
-</p>
+这套 Codex 插件和独立 Skill 把论文中的一句话追溯到原始记录、分析代码和图表。它可以从一个研究问题开始，也可以只检查一张图、一段论文或一次实验。下文用 5 台设备的模拟记录，展示如何发现均值掩盖的反例，以及怎样在润色时保留这个限制。
 
-<p align="center">
-  面向 STEM 论文与实验的完整科研工作流：<br>
-  <code>FRAME → BUILD → COMMUNICATE → CHALLENGE</code>
-</p>
-
----
-
-## 3.1 版科研核验
-
-- [本地核验指南](references/verification.md)提供四项检查。题录冲突留待裁决，双解析器核对 PDF 原句，pandas 和 DuckDB 检查跨组泄漏，文件变更后按主张定位复核范围。
-- [上游方法对照](references/method-updates.md)记录 9 个原始项目的版本与适用方法。5 个有更新，4 个版本未变。另加入固定预算实验、分支筛选和逐条裁定返修意见的做法。
-- 运行 `python scripts/find.py --tested` 查看实测工具。用 `python scripts/find.py --stage literature` 查看文献方向的候选。
-
-- 生成文档默认使用[三线表](references/document-tables.md)。用户指定其他样式或模板时，以用户要求为准。
-- [科研项目索引](catalog/README.md)收录 5,047 个超过 500 星的 GitHub 候选。支持离线筛选、按阶段选择和增量恢复检索。
-- [科研代码交叉审查](skills/research-code-review/SKILL.md)贯穿实验、分析、绘图和论文核对。AI 检查实现，独立工具执行静态检查和行为测试，再从原始输入复算关键数字。
-- [工具选择指南](references/project-routes.md)涵盖 Python、R、JS/TS、Shell 和 C++。缺少测试、运行失败、数据泄漏或重复样本都要明确记录。
-- 旧项目名为 Aletheia Research。升级后使用新的插件名和主技能名，原有阶段命令保持有效。请避免同时启用新旧两套插件。
+[安装](#安装) · [研究流程](#研究流程) · [示例结果](#示例结果) · [本地复验](#本地复验) · [项目索引](catalog/README.md) · [技能入口](SKILL.md)
 
 ## 安装
 
-### Codex 插件
+**Codex 插件**包含 16 个阶段技能和一个本地 MCP 服务。运行以下命令，然后重新打开会话。MCP 需要可从 PATH 启动的 Python 3.10 或更新版本。
 
 ```bash
 codex plugin marketplace add yan-stone-computer/awesome-ai-research-skills
 codex plugin add awesome-ai-research-skills@awesome-ai-research-skills
 ```
 
-新会话中用 `$research-command` 启动研究，或直接调用 `$research-code-review`。插件与以下独立 Skill 任选一种安装。
+已有本仓库的用户可先执行 `codex plugin marketplace upgrade awesome-ai-research-skills`，再执行上面的第二条命令。旧版名为 Aletheia Research，避免同时启用新旧插件。
 
-### 独立 Skill
-
-#### Windows
+**独立 Skill** 适合希望从单一入口调用的用户。以下命令按系统任选一条，与插件任选一种安装方式。
 
 ```powershell
 git clone https://github.com/yan-stone-computer/awesome-ai-research-skills.git "$env:USERPROFILE\.codex\skills\awesome-ai-research-skills"
 ```
 
-#### macOS / Linux
-
 ```bash
 git clone https://github.com/yan-stone-computer/awesome-ai-research-skills.git "$HOME/.codex/skills/awesome-ai-research-skills"
 ```
 
-然后在新开的 Codex 对话中直接说：
+插件用 `$research-command`，独立安装用 `$awesome-ai-research-skills`。在仓库根目录可以直接试下面的任务。
 
-```text
-Use $awesome-ai-research-skills to turn my research question into a falsifiable study plan.
-```
+> 用 $research-command 检查 examples/paired.csv。先按设备配对，复算平均延迟，再找出变慢的设备。以 15 ms 为目标，画出每台设备的变化。最后写两句话说明结果和限制。
 
-[查看 3.1 验收记录](reviews/round-06-integration.md)
+## 研究流程
 
-## 在本地复验
+![四阶段工作流及各阶段需要保存的证据](assets/workflow.svg)
 
-使用独立的 Python 3.10+ 环境。以下命令在本仓库根目录执行，每次复验使用新报告路径。仅在可信项目中运行测试。报告会记录命令、文件哈希及工具输出，分享前先检查敏感信息。
+**图 1　研究流程与证据账本。** 实线表示研究推进方向，虚线连接各阶段需要复核的记录。若评审发现某个设备的 ID 重复，可以沿记录找回受影响的统计量、图表和正文。[FigureSpec 源文件](examples/workflow.json) · [ARIS 渲染器](sources/figure-spec/figure_renderer.py)
+
+1. **提出问题。** [总控](skills/research-command/SKILL.md)从现有材料出发。[选题](skills/research-scoping/SKILL.md)给出可证伪假设，[文献地图](skills/literature-map/SKILL.md)和[精读](skills/paper-deep-read/SKILL.md)找出最接近的研究与反例。
+2. **建立证据。** [实验设计](skills/experiment-protocol/SKILL.md)确定基线、配对单位和停止条件。[实验执行](skills/experiment-operations/SKILL.md)保留原始记录，[代码审查](skills/research-code-review/SKILL.md)与[统计复核](skills/results-statistics/SKILL.md)检查泄漏、分母和计算路径。
+3. **写成论文。** [绘图](skills/academic-figures/SKILL.md)和[写作](skills/manuscript-craft/SKILL.md)共享同一份结果。[引文核验](skills/citation-integrity/SKILL.md)检查原文支持范围，[保义润色](skills/academic-humanizer/SKILL.md)核对改写前后的对象、数字和语气。
+4. **评审与交付。** [交叉评审](skills/adversarial-review/SKILL.md)寻找足以推翻结论的证据。[返修](skills/revision-response/SKILL.md)逐项复验，[交付](skills/research-dissemination/SKILL.md)检查最终文件，[研究记录](skills/research-ops/SKILL.md)保存版本与未解决的问题。
+
+## 示例结果
+
+### 平均延迟降低，设备 C 却变慢了
+
+[模拟数据](examples/paired.csv)中，每行对应同一台设备上基线模型与候选模型的延迟，单位为毫秒。每台设备等权。先在设备内计算候选值减去基线值，再对 5 个差值取平均。
+
+![左图展示每台设备的基线和候选延迟，右图展示四个负差值和一个正差值](assets/results.svg)
+
+**图 2　配对延迟及设备间差异。** 设备 A 至 E 的差值依次为 −2、−3、+1、−2、−3 ms，平均为 −1.8 ms。设备 C 从 17 ms 增至 18 ms。因此，“平均延迟降低”有数据支持，“每台设备都更快”没有。
+
+![三线表示例，基线均值 20.2 ms，候选均值 18.4 ms](assets/table.svg)
+
+**表 1　相同数据下的目标达成情况。** 候选模型仍比预设的 15 ms 目标高 3.4 ms。这组模拟数据只用于说明核验过程。生成文档默认采用[三线表](references/document-tables.md)，用户指定其他格式或模板时按其要求处理。
+
+### 润色如何保留结论的边界
+
+![修改前后保留了设备数、延迟、目标和未达标的结论](assets/editing.svg)
+
+**图 3　同一段结果的改写。** 对照[原稿](examples/before.txt)和[修改稿](examples/after.txt)，可以看到开场套话被删去，“未达到”仍在。数字检查通过后还要检查语义。例如把设备 C 和 D 的名称对调，即便数字顺序完全相同，结论也会出错。
+
+写作方法综合 Humanizer、Humanizer-zh、academic-humanizer 与 AIGCkiller 的局部编辑做法。[方法来源与版本](references/studio.md)列出了采用范围。润色不得改数据，也不承诺检测分数。只有评审先指出具体问题，且原始证据支持更正，才可保留原件、另存更正版并复查所有相关结果。
+
+## 绘图与本地工具
+
+- 有 Python 或 R 绘图工程时优先沿用。Nature 和 academic-plotting 负责定量图，PaperSpine 与 Supervisor 辅助选择最能回答问题的图型。
+- AgentFigureGallery 提供 284 条参考图索引。Vision 读取参考图、指导示意草图并检查导出结果。图例数据始终取自本研究。
+- 架构图可用 ARIS FigureSpec 导出 SVG，已有文件按需走 Draw.io 或 Visio。原生 VSDX 需要可用的 Visio 环境。缺少视觉工具时，交付记录会注明尚未完成的检查。
+- [本地 MCP](references/studio.md) 提供 `find_projects`、`figure_skill`、`figure_references` 和 `check_revision`。服务只读，搜索索引与比对文字均无需 API 密钥。访问上游预览图需要联网。
+
+## 本地复验
+
+在仓库根目录、可信的独立 Python 环境中执行。每次使用新的报告文件名。分享报告前检查其中的路径和日志。
 
 ```bash
 python -m pip install -r requirements-check.txt
+python scripts/paired.py examples/paired.csv
+python scripts/edit_guard.py examples/before.txt examples/after.txt
 python scripts/review.py scripts --tests tests --output ../checks-001.json
 ```
 
-脚本只运行 Ruff、mypy 和 pytest。AI 评审另需 [OCR CLI](https://github.com/alibaba/open-code-review) 和宿主助手。默认采用 Delegate。自动检查全部通过后，AI 和科学复核状态仍为 pending。GitHub Actions 同步运行本地检查。
+预期得到 5 对记录、平均差值 −1.8 ms，润色检查状态为 `semantic_review_required`。重复的设备 ID 会使配对计算停止。若在修改稿中删掉“未”，检查应返回 `hold`。
 
-例如两个种子的结果表中，第二个种子有两条记录。直接按行求均值会让它获得双倍权重。`python scripts/paired.py results.csv` 会拒绝重复 ID，提示研究者先核实配对单位和缺失运行。
+科研代码须经过三项核对。默认由当前助手按 [Open Code Review Delegate](https://github.com/alibaba/open-code-review) 规则读实际差异，Ruff、mypy、pytest 分别检查静态问题、类型与行为，再从原始输入独立复算。`review.py` 仅执行中间的自动检查。缺失的审查要保留为待核验。[本地核验方法](references/verification.md) · [多语言工具选择](references/project-routes.md)
 
-## 科研工作流
+## 收录范围与许可
 
-| 阶段 | 通过条件 |
-|---|---|
-| FRAME · 定义问题 | 形成可证伪问题，找出最近邻工作和最强反例 |
-| BUILD · 建立证据 | 基线公平，保留原始结果，代码经过审查，关键指标能独立复算 |
-| COMMUNICATE · 撰写 | 每个核心主张能回到数据、图表或原文 |
-| CHALLENGE · 交叉评审 | 分开审查贡献与方法，复验修复并说明残余风险 |
+2027 年 1 月 1 日的[项目快照](catalog/README.md)包含 5,047 个检索时超过 500 星的公开 GitHub 候选项目。[12 个工具的实测记录](catalog/tested.json)与[原有 9 个项目的方法核对](references/method-updates.md)分开维护。关键词和公开合集会有遗漏，收录不代表通过代码审核。用 `python scripts/find.py --tested` 查询实测工具。
 
-## 🧪 可以直接这样用
-
-<table>
-<tr>
-<td width="50%">
-
-**选题与文献**
-
-```text
-用 $awesome-ai-research-skills 判断这个方向值不值得做，
-列出最近邻工作、最强反例和最小可行实验。
-```
-
-**实验复现**
-
-```text
-用 $awesome-ai-research-skills 设计对照实验，
-先给失败标准和日志清单，再写代码。
-```
-
-</td>
-<td width="50%">
-
-**论文与图表**
-
-```text
-用 $awesome-ai-research-skills 把我的结果整理成论文叙事，
-每个 Claim 绑定证据、图表和引用。
-```
-
-**模拟审稿**
-
-```text
-用 $awesome-ai-research-skills 从审稿人视角攻击我的方法、
-基线、统计和结论，按拒稿风险排序。
-```
-
-</td>
-</tr>
-</table>
-
-## 🧰 15 个内置能力
-
-| 阶段 | 能力 | 解决什么 |
-|---|---|---|
-| 总控 | `research-command` | 跨阶段路由与证据门禁 |
-| 选题 | `research-scoping` | 创新性、可行性、反例与停止条件 |
-| 文献 | `literature-map` | 多来源检索、去重、证据地图 |
-| 精读 | `paper-deep-read` | 公式、方法、实验结果与边界 |
-| 设计 | `experiment-protocol` | 假设转可证伪实验 |
-| 执行 | `experiment-operations` | GPU、训练、评估、复现与监控 |
-| 代码 | [research-code-review](skills/research-code-review/SKILL.md) | AI 审查、多工具检查、独立重算和复验 |
-| 分析 | `results-statistics` | 误差、消融、替代解释与统计报告 |
-| 图表 | `academic-figures` | 数据图、机制图、多面板与视觉审计 |
-| 写作 | `manuscript-craft` | 叙事、章节、压缩与改写 |
-| 引用 | `citation-integrity` | DOI、元数据、claim-to-source |
-| 评审 | `adversarial-review` | 红队、交叉审稿、拒稿风险排序 |
-| 返修 | `revision-response` | 拆解意见、补实验、逐点回复 |
-| 交付 | `research-dissemination` | LaTeX、PDF、DOCX、PPT、海报 |
-| 治理 | `research-ops` | 状态、日志、证据账本、交接与恢复 |
-
-主入口见 [SKILL.md](SKILL.md)。各阶段方法保存在 [skills/](skills/)，
-工具与工作流细节保存在 [references/](references/)。
-
-## 🔍 它特别坚持什么
-
-- **Claim → Evidence → Artifact**：不能落到数据、图表、代码或引文的主张，不算完成。
-- **执行状态诚实**：没运行就是没运行，没配置就是降级，不编造结果。
-- **独立视角**：相似技能不是简单去重，而是保留用于交叉挑战的不同方法论。
-- **最小下一步**：两轮修改没有实质改善时停止堆内容，报告剩余风险。
-- **可恢复项目**：长期任务维护 brief、state、log、evidence ledger 和 claim matrix。
-
-## 🔌 已融合的科研工具
-
-`LaTeX` · `PDF` · `DOCX` · `XLSX` · `PPTX` · `Zotero` · `Consensus` · `Exa` · `GitHub` · `NVIDIA` · `Python` · `uv` · `MLflow` · `DVC` · `Snakemake`
-
-外部服务或 GPU 不可用时，Skill 必须明确报告降级，不得虚构外部验证。
-
-## 📦 项目结构
-
-```text
-awesome-ai-research-skills/
-├── catalog/               # 可查询的 GitHub 项目快照
-├── scripts/               # 查询、刷新、审核和配对重算
-├── SKILL.md               # 唯一入口与渐进式路由
-├── agents/openai.yaml     # Codex UI 元数据
-├── skills/                # 15 个阶段能力
-├── references/            # 工作流、证据契约、工具和来源目录
-├── sources/licenses/      # 第三方许可证原文
-├── sources/               # 上游方法快照，便于审计
-├── assets/                # 图标与编排图
-└── THIRD_PARTY_NOTICES.md # 来源、commit 与许可说明
-```
-
-## ⚖️ 许可证边界
-
-这是一个**混合许可证**项目，包含 MIT、Apache-2.0、CC BY-NC 4.0 和 CC BY-NC-SA 4.0 内容。
-
-发布、二次分发或商业使用前，请阅读：
-
-- [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
-- [sources/licenses/](sources/licenses/)
-
-尤其注意：**包含 CC BY-NC 内容的版本不得用于商业再分发。**
-
-## 🌱 适合谁
-
-- 正在做论文、实验或复现的研究生与研究者；
-- 需要把文献、代码、结果和写作连成证据链的实验室；
-- 想让 Agent 参与科研，但拒绝“看起来很努力”的幻觉输出的人；
-- 需要把科研工作流沉淀成可审计、可维护资产的工程团队。
-
----
-
-<p align="center">
-  <strong>把科研从“生成文本”变成“积累可验证证据”。</strong><br>
-  <code>$awesome-ai-research-skills</code>
-</p>
+项目采用混合许可，部分上游材料含非商业使用限制。再分发前请核对[第三方声明](THIRD_PARTY_NOTICES.md)及[各项许可](sources/licenses/)。

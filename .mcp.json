@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "research-studio": {
+      "command": "python",
+      "args": [
+        "-I",
+        "-B",
+        "-S",
+        "scripts/research_mcp.py"
+      ],
+      "cwd": "."
+    }
+  }
+}

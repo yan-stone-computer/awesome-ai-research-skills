@@ -1,7 +1,7 @@
 {
   "name": "awesome-ai-research-skills",
-  "version": "3.1.0",
-  "description": "Trace claims to source pages, check data splits and review research code with multiple tools.",
+  "version": "3.2.0",
+  "description": "从文献检索到论文返修，交叉审查科研代码，复算关键结果，保留原意和数据，复用现有绘图技能。",
   "author": {
     "name": "yan-stone-computer"
   },
@@ -16,8 +16,8 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "Awesome AI Research Skills",
-    "shortDescription": "Plan studies, review analysis code and trace claims to evidence.",
-    "longDescription": "Connect literature, protocols, experiments, code review, statistical checks, figures and manuscripts. Use local checks and a separate scientific review before relying on computed evidence.",
+    "shortDescription": "审查科研代码、复算结果、保义润色、绘图与视觉复核",
+    "longDescription": "16 个科研技能连接选题、文献、实验、复算与交付。本地 MCP 可检索工具和图例、选择已有绘图技能、对照修改前后的数据与限定语。",
     "developerName": "yan-stone-computer",
     "category": "Research",
     "capabilities": [
@@ -26,12 +26,13 @@
       "Write"
     ],
     "defaultPrompt": [
-      "设计一个有明确反例、基线和停止条件的实验。",
-      "交叉审查实验代码、数据划分和统计结果，列出未验证的结论。",
-      "逐项核对论文主张与引文、代码和原始结果。"
+      "核对实验代码、数据划分和结果，按证据列出待复核的主张。",
+      "保留数据和结论强度，删去这段论文里的套话。",
+      "沿用现有绘图环境，参考 AgentFigureGallery 选图，导出后逐面板核对。"
     ],
     "brandColor": "#17324D",
     "composerIcon": "./assets/aletheia-mark.svg",
     "logo": "./assets/aletheia-mark.svg"
-  }
+  },
+  "mcpServers": "./.mcp.json"
 }

@@ -19,7 +19,7 @@ def test_installation_metadata():
     assert plugin["name"] == entry["name"] == market["name"]
     assert (ROOT / plugin["interface"]["logo"]).is_file()
     paths = sorted((ROOT / plugin["skills"]).glob("*/SKILL.md"))
-    assert len(paths) == 15
+    assert len(paths) == 16
     for path in [ROOT / "SKILL.md", *paths]:
         name = path.parent.name if path.parent != ROOT else plugin["name"]
         text = path.read_text(encoding="utf-8")

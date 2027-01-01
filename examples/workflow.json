@@ -1,0 +1,197 @@
+{
+  "title": "Research workflow",
+  "canvas": {
+    "width": 1180,
+    "height": 498
+  },
+  "style": {
+    "font_size": 23,
+    "font_family": "Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif",
+    "bg_color": "#F6F6EF",
+    "palette": [
+      "#11685F",
+      "#B74C2E"
+    ]
+  },
+  "nodes": [
+    {
+      "id": "n0",
+      "x": 158,
+      "y": 181,
+      "width": 226,
+      "height": 114,
+      "label": "研究问题",
+      "sublabel": "反例与检索记录",
+      "stroke": "#11685F",
+      "fill": "#E2F1EA",
+      "text_color": "#123939"
+    },
+    {
+      "id": "m0",
+      "x": 158,
+      "y": 335,
+      "width": 226,
+      "height": 64,
+      "label": "问题与证据缺口",
+      "font_size": 19,
+      "stroke": "#153C3B",
+      "fill": "#153C3B",
+      "text_color": "#FFFFFF"
+    },
+    {
+      "id": "n1",
+      "x": 446,
+      "y": 181,
+      "width": 226,
+      "height": 114,
+      "label": "实验复现",
+      "sublabel": "代码与原始数据",
+      "stroke": "#11685F",
+      "fill": "#E2F1EA",
+      "text_color": "#123939"
+    },
+    {
+      "id": "m1",
+      "x": 446,
+      "y": 335,
+      "width": 226,
+      "height": 64,
+      "label": "数据划分与复算",
+      "font_size": 19,
+      "stroke": "#153C3B",
+      "fill": "#153C3B",
+      "text_color": "#FFFFFF"
+    },
+    {
+      "id": "n2",
+      "x": 734,
+      "y": 181,
+      "width": 226,
+      "height": 114,
+      "label": "写作与绘图",
+      "sublabel": "图表与引文定位",
+      "stroke": "#11685F",
+      "fill": "#E2F1EA",
+      "text_color": "#123939"
+    },
+    {
+      "id": "m2",
+      "x": 734,
+      "y": 335,
+      "width": 226,
+      "height": 64,
+      "label": "原意与数字核对",
+      "font_size": 19,
+      "stroke": "#153C3B",
+      "fill": "#153C3B",
+      "text_color": "#FFFFFF"
+    },
+    {
+      "id": "n3",
+      "x": 1022,
+      "y": 181,
+      "width": 226,
+      "height": 114,
+      "label": "独立评审",
+      "sublabel": "问题与复验记录",
+      "stroke": "#B74C2E",
+      "fill": "#FFE8D8",
+      "text_color": "#123939"
+    },
+    {
+      "id": "m3",
+      "x": 1022,
+      "y": 335,
+      "width": 226,
+      "height": 64,
+      "label": "定位受影响主张",
+      "font_size": 19,
+      "stroke": "#153C3B",
+      "fill": "#153C3B",
+      "text_color": "#FFFFFF"
+    }
+  ],
+  "edges": [
+    {
+      "from": "n0",
+      "to": "m0",
+      "style": "dashed",
+      "color": "#11685F"
+    },
+    {
+      "from": "n0",
+      "to": "n1",
+      "color": "#11685F"
+    },
+    {
+      "from": "n1",
+      "to": "m1",
+      "style": "dashed",
+      "color": "#11685F"
+    },
+    {
+      "from": "n1",
+      "to": "n2",
+      "color": "#11685F"
+    },
+    {
+      "from": "n2",
+      "to": "m2",
+      "style": "dashed",
+      "color": "#11685F"
+    },
+    {
+      "from": "n2",
+      "to": "n3",
+      "color": "#11685F"
+    },
+    {
+      "from": "n3",
+      "to": "m3",
+      "style": "dashed",
+      "color": "#11685F"
+    }
+  ],
+  "labels": [
+    {
+      "text": "01   FRAME",
+      "x": 158,
+      "y": 94,
+      "font_size": 18,
+      "color": "#11685F",
+      "anchor": "middle"
+    },
+    {
+      "text": "02   BUILD",
+      "x": 446,
+      "y": 94,
+      "font_size": 18,
+      "color": "#11685F",
+      "anchor": "middle"
+    },
+    {
+      "text": "03   COMMUNICATE",
+      "x": 734,
+      "y": 94,
+      "font_size": 18,
+      "color": "#11685F",
+      "anchor": "middle"
+    },
+    {
+      "text": "04   CHALLENGE",
+      "x": 1022,
+      "y": 94,
+      "font_size": 18,
+      "color": "#11685F",
+      "anchor": "middle"
+    },
+    {
+      "text": "EVIDENCE LEDGER     /     证据账本贯穿各阶段，修正后回查关联的图、表和正文",
+      "x": 590,
+      "y": 444,
+      "font_size": 22,
+      "color": "#103E39",
+      "anchor": "middle"
+    }
+  ]
+}

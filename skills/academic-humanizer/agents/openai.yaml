@@ -1,0 +1,5 @@
+interface:
+  display_name: "学术保义润色"
+  short_description: "保留研究结论、数字、限定语与引文，精简中英文论文"
+  default_prompt: "使用 $academic-humanizer 精简这段论文，逐句核对原意和数据。"
+  brand_color: "#11685F"

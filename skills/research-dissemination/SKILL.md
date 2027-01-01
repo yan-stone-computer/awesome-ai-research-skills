@@ -5,6 +5,8 @@ description: 学术展示与成果交付。用于论文 LaTeX/PDF/DOCX 排版、
 
 # 学术展示与成果转化
 
+润色与去 AI 味遵守[保义润色](../academic-humanizer/SKILL.md)，保留原意、数据和结论强度。只有评审先指出问题且原始证据核实后，才可按[更正流程](../../references/studio.md#correction)另存新版本。图表走[现有绘图技能与视觉复核](../academic-figures/SKILL.md)。
+
 生成文档时，表格默认使用[三线表](../../references/document-tables.md)，只保留顶线、表头下横线和底线。用户指定其他格式或模板时按其要求执行。
 
 构建最终文档前对已登记的主张做[证据检查](../../references/verification.md#trace)。逐项确认版本一致后再导出。导出后检查表格、图注和正文中的数字能否回到同一份输入。
