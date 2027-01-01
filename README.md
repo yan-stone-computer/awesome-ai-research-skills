@@ -24,6 +24,7 @@
 
 ## 3.0 版新增功能
 
+- 生成文档默认使用[三线表](references/document-tables.md)。用户指定其他样式或模板时，以用户要求为准。
 - [科研项目索引](catalog/README.md)收录 3,483 个超过 500 星的 GitHub 候选。支持离线筛选、按阶段选择和增量恢复检索。
 - [科研代码交叉审查](skills/research-code-review/SKILL.md)贯穿实验、分析、绘图和论文核对。AI 检查实现，独立工具执行静态检查和行为测试，再从原始输入复算关键数字。
 - [工具选择指南](references/project-routes.md)涵盖 Python、R、JS/TS、Shell 和 C++。缺少测试、运行失败、数据泄漏或重复样本都要明确记录。

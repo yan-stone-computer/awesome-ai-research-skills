@@ -11,6 +11,8 @@ Organize research as `FRAME → BUILD → COMMUNICATE → CHALLENGE`. The outcom
 
 For research code, notebooks, experiment settings and computed claims, run [research-code-review](skills/research-code-review/SKILL.md) before accepting results. Require AI review, complementary checks from different projects and independent numerical evidence. Keep affected claims pending on incomplete coverage.
 
+Default to [three-line tables](references/document-tables.md) in generated documents. Use only top, header-bottom and bottom rules, without vertical or body grid lines. Follow any format or template the user specifies.
+
 ## First reads
 
 - For a new or cross-stage task, read [references/workflow.md](references/workflow.md).
