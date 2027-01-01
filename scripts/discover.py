@@ -6,16 +6,16 @@ import subprocess
 import time
 from datetime import datetime, timezone
 from pathlib import Path
+from tempfile import NamedTemporaryFile
+from typing import TYPE_CHECKING
+
+if TYPE_CHECKING or __package__:
+    from .linked import resolve
+else:
+    from linked import resolve
 
 CATALOG = Path(__file__).resolve().parents[1] / "catalog"
-QUERIES = {
-    "research": "topic:research|topic:science|topic:ai-for-science|topic:research-tools|topic:academic|topic:research-assistant|ai scientist|自动科研|学术研究|topic:research-skills|academic research|research agent|scientific research|科研|topic:ai-scientist|topic:deep-research|research workflow|research skills|topic:open-science|topic:scientific-computing",
-    "literature": "topic:paper-management|topic:literature|topic:scientific-papers|topic:citation-management|topic:openalex|topic:semantic-scholar|文献|literature review|topic:arxiv|topic:zotero|topic:bibtex|topic:literature-review|topic:citation|research papers|topic:academic-search|systematic review|paper reading|topic:reference-manager|scholarly|topic:pdf-extraction",
-    "experiments": "topic:experiments|topic:experiment|topic:benchmark|topic:machine-learning-operations|topic:distributed-training|topic:scientific-machine-learning|topic:reproducibility|topic:experiment-tracking|topic:mlops|topic:data-versioning|topic:experiment-management|topic:workflow-engine topic:science|topic:benchmarking topic:machine-learning|topic:hyperparameter-optimization|topic:jupyter|topic:reproducible-research|topic:machine-learning-framework|topic:scientific-workflows|topic:dataset-management",
-    "analysis": "topic:physics|topic:astronomy|topic:mathematics|topic:geospatial|topic:optimization|topic:linear-algebra|topic:statistics|topic:statistical-analysis|topic:time-series-analysis|topic:causal-inference|topic:bayesian-inference|topic:data-analysis|topic:numerical-methods|topic:simulation topic:physics|topic:data-validation|topic:scientific-visualization|topic:plotting|topic:matplotlib",
-    "writing": "topic:academic-publishing|topic:scientific-writing|topic:writing-tools|topic:academic-writing|topic:latex|topic:typst|topic:peer-review|topic:pandoc|topic:quarto|academic paper|scientific writing|topic:research-paper|论文写作",
-    "review": "topic:ai-code-review|topic:code-review-tool|topic:static-code-analysis|topic:code-review|topic:static-analysis|topic:type-checking|topic:property-based-testing|topic:testing-framework|ai code review|topic:linting|topic:code-quality|topic:unit-testing",
-}
+QUERIES = json.loads((CATALOG / "queries.json").read_text(encoding="utf-8"))
 DIRECT = {
     "review": [
         "alibaba/open-code-review",
@@ -137,9 +137,11 @@ def collect(entries, item, stage):
     ):
         return
     key = item["id"]
+    topics = set(entries.get(key, {}).get("topics", [])) | set(item.get("topics") or [])
     stages = entries.get(key, {}).get("stages", [])
     entries[key] = {
         "id": key,
+        "topics": sorted(topics),
         "repo": item["full_name"],
         "stars": item["stargazers_count"],
         "license": (item.get("license") or {}).get("spdx_id"),
@@ -156,10 +158,9 @@ def main():
     )
     args = parser.parse_args()
     entries: dict[int, dict] = {}
+    linked = list(resolve(args.cache / "links" if args.cache else None))
     counts = {}
-    jobs = [
-        (stage, term) for stage, terms in QUERIES.items() for term in terms.split("|")
-    ]
+    jobs = [(stage, term) for stage, terms in QUERIES.items() for term in terms]
     for stage, term in [("seed", name) for name in SEEDS] + jobs:
         cache = args.cache and args.cache / (
             term.replace("/", "_").replace(":", "-") + ".json"
@@ -179,17 +180,31 @@ def main():
                         collect(entries, item, group)
         counts[term] = len(rows)
         print(term, len(rows), len(entries), flush=True)
+    tested = json.loads((CATALOG / "tested.json").read_text(encoding="utf-8"))
+    for item in linked:
+        collect(entries, item, "linked")
+    for project in entries.values():
+        if project["repo"] in tested:
+            project["stages"] = sorted(
+                set(project["stages"] + [tested[project["repo"]][0]])
+            )
     snapshot = {
+        "links_resolved": len(linked),
         "completed": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "queries": counts,
-        "projects": sorted(entries.values(), key=lambda x: -x["stars"]),
     }
     args.output.parent.mkdir(parents=True, exist_ok=True)
-    tmp = args.output.with_suffix(".tmp")
-    tmp.write_text(
-        json.dumps(snapshot, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+    projects = sorted(entries.values(), key=lambda x: (-x["stars"], x["repo"]))
+    prefix = json.dumps(snapshot, ensure_ascii=False, indent=2).rstrip()[:-1].rstrip()
+    rows = ",\n".join(
+        "    " + json.dumps(project, ensure_ascii=False) for project in projects
     )
-    tmp.replace(args.output)
+    data = prefix + ',\n  "projects": [\n' + rows + "\n  ]\n}\n"
+    with NamedTemporaryFile(
+        "w", encoding="utf-8", dir=args.output.parent, delete=False
+    ) as tmp:
+        tmp.write(data)
+    Path(tmp.name).replace(args.output)
 
 
 if __name__ == "__main__":

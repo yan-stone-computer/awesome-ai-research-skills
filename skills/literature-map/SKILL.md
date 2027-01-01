@@ -7,6 +7,8 @@ description: 文献全景与证据库。用于多来源检索、去重、全文�
 
 生成文档时，表格默认使用[三线表](../../references/document-tables.md)，只保留顶线、表头下横线和底线。用户指定其他格式或模板时按其要求执行。
 
+已有题录先用[题录排查](../../references/verification.md#triage)，再补搜缺口。同一 DOI 的不同标题、同一题名的不同版本都交给人工裁决，保留纳排理由和原始 ID。
+
 涉及科研代码、Notebook、实验配置或据此得出的数字时，先执行[科研代码交叉审查](../research-code-review/SKILL.md)，按[项目用途](../../references/project-routes.md)选工具。未通过前，受影响的结论保留为待核查。
 
 目标不是堆参考，而是让问题、流派、反例、方法和证据缺口形成可查询地图。

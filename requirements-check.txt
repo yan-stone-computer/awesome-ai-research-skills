@@ -6,3 +6,8 @@ numpy
 scipy
 pandas
 PyYAML
+duckdb
+rapidfuzz
+pypdf
+pymupdf
+reportlab

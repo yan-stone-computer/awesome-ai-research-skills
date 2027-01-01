@@ -1,7 +1,7 @@
 {
   "name": "awesome-ai-research-skills",
-  "version": "3.0.1",
-  "description": "Evidence-first STEM research with mandatory multi-tool review of research code.",
+  "version": "3.1.0",
+  "description": "Trace claims to source pages, check data splits and review research code with multiple tools.",
   "author": {
     "name": "yan-stone-computer"
   },

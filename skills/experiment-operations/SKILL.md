@@ -7,6 +7,8 @@ description: AI 实验执行与复现。用于训练、微调、蒸馏、量化�
 
 生成文档时，表格默认使用[三线表](../../references/document-tables.md)，只保留顶线、表头下横线和底线。用户指定其他格式或模板时按其要求执行。
 
+涉及独立分组时先跑[划分核查](../../references/verification.md#split)。沿数据流追踪标签由谁生成、变换在哪个子集拟合、评估入口是否确实执行。保留未通过的运行。
+
 涉及科研代码、Notebook、实验配置或据此得出的数字时，先执行[科研代码交叉审查](../research-code-review/SKILL.md)，按[项目用途](../../references/project-routes.md)选工具。未通过前，受影响的结论保留为待核查。
 
 只加载当前实验涉及的领域技能，不把 AI Research 的几十个框架说明同时塞入上下文。

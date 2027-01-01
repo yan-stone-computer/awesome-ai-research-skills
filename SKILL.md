@@ -13,6 +13,12 @@ For research code, notebooks, experiment settings and computed claims, run [rese
 
 Default to [three-line tables](references/document-tables.md) in generated documents. Use only top, header-bottom and bottom rules, without vertical or body grid lines. Follow any format or template the user specifies.
 
+## Start from the available evidence
+
+- For an existing bibliography, PDF, split manifest or changed artifact, use the relevant [local check](references/verification.md). A matching quote establishes location only. A stable hash establishes file identity only.
+- For competing methods, consult the [upstream comparisons](references/method-updates.md). Prefer tested tools with `python scripts/find.py --tested`. Treat search results and vendored snapshots as references. Do not run arbitrary projects from the catalog.
+- For a resumed study, identify affected claims first. Carry forward intact work. Revisit failed checks and downstream figures or prose that depend on them.
+
 ## First reads
 
 - For a new or cross-stage task, read [references/workflow.md](references/workflow.md).
@@ -32,6 +38,7 @@ Choose one primary capability for the current stage. Load a second capability on
 | Deep-read a paper | [skills/paper-deep-read/SKILL.md](skills/paper-deep-read/SKILL.md) |
 | Turn a hypothesis into an experiment protocol | [skills/experiment-protocol/SKILL.md](skills/experiment-protocol/SKILL.md) |
 | Run or reproduce GPU/AI experiments | [skills/experiment-operations/SKILL.md](skills/experiment-operations/SKILL.md) |
+| Audit research code and data splits | [skills/research-code-review/SKILL.md](skills/research-code-review/SKILL.md) |
 | Analyze results, uncertainty, or attribution | [skills/results-statistics/SKILL.md](skills/results-statistics/SKILL.md) |
 | Create or audit research figures | [skills/academic-figures/SKILL.md](skills/academic-figures/SKILL.md) |
 | Draft or revise paper sections | [skills/manuscript-craft/SKILL.md](skills/manuscript-craft/SKILL.md) |

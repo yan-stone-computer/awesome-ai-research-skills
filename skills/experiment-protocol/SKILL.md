@@ -7,6 +7,8 @@ description: 研究方案与实验设计。用于把假设转成可证伪预测�
 
 生成文档时，表格默认使用[三线表](../../references/document-tables.md)，只保留顶线、表头下横线和底线。用户指定其他格式或模板时按其要求执行。
 
+把预测写成可检验的断言。先定义独立实体、切分单位和失效条件。需要组间隔离时在方案里指定[划分清单](../../references/verification.md#split)，为每一折分别保存。
+
 涉及科研代码、Notebook、实验配置或据此得出的数字时，先执行[科研代码交叉审查](../research-code-review/SKILL.md)，按[项目用途](../../references/project-routes.md)选工具。未通过前，受影响的结论保留为待核查。
 
 实验前先锁定“什么结果会让假设失败”，再运行。
@@ -53,3 +55,5 @@ description: 研究方案与实验设计。用于把假设转成可证伪预测�
 
 复杂数据、环境或运行记录使用 [reproducibility-stack.md](../../references/reproducibility-stack.md)
 中的最少补充工具；不要为了“看起来规范”同时引入多套追踪系统。
+
+同时比较多个方案时，按[探索分支与预算规则](../../references/method-updates.md#新增的方法参考)锁定评价入口与资源预算。记录父实验、单次改动、被淘汰的分支和停止理由，最后在未参与选择的数据上重验。

@@ -7,6 +7,8 @@ description: 论文精读与证据综合。用于真正读懂一篇论文的路�
 
 生成文档时，表格默认使用[三线表](../../references/document-tables.md)，只保留顶线、表头下横线和底线。用户指定其他格式或模板时按其要求执行。
 
+每张精读卡标注已读和未读的章节与附录。从关键句回到对应实验、图表和限制，用[双解析器定位](../../references/verification.md#locate)记录文件版本和 PDF 页码。
+
 涉及科研代码、Notebook、实验配置或据此得出的数字时，先执行[科研代码交叉审查](../research-code-review/SKILL.md)，按[项目用途](../../references/project-routes.md)选工具。未通过前，受影响的结论保留为待核查。
 
 目标是从“论文写了什么”推进到“作者为什么相信、哪一步真正承载结论、证据到哪里为止”。

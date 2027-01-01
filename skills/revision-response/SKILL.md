@@ -7,6 +7,8 @@ description: 返修、回复与重投。用于拆解审稿意见、规划补实�
 
 生成文档时，表格默认使用[三线表](../../references/document-tables.md)，只保留顶线、表头下横线和底线。用户指定其他格式或模板时按其要求执行。
 
+逐条记录原意见、可验证问题、应对动作、证据和修改位置。缺证据就补实验或收窄结论。复审聚焦原问题及修订连带影响，并查[证据变更](../../references/verification.md#trace)。
+
 涉及科研代码、Notebook、实验配置或据此得出的数字时，先执行[科研代码交叉审查](../research-code-review/SKILL.md)，按[项目用途](../../references/project-routes.md)选工具。未通过前，受影响的结论保留为待核查。
 
 先把“意见、事实、可做工作、不可做工作”分开，再写礼貌文字。
@@ -41,3 +43,5 @@ Cover letter
 
 不得编造实验、页号、图 panel 或作者决定。没有完成的补实验写 `AUTHOR_INPUT_NEEDED` 或
 `UNAVAILABLE`，不要用语气掩盖。
+
+参考 [PaperJury 的处理流程](../../references/method-updates.md#新增的方法参考)，先判定意见是否成立。区分可直接修复、需作者决策和证据不支持的意见。每项保留原文位置、处置理由、修改后位置和复查结果。

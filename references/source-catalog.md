@@ -52,3 +52,5 @@
 
 `uv`、MLflow、DVC、Quarto、Snakemake 和 `nbconvert` 用于补齐环境、数据、运行和报告重建；
 选择条件和 R1 门禁见 [reproducibility-stack.md](reproducibility-stack.md)。
+
+[上游方法对照](method-updates.md)记录本轮核查版本、引用文件及适用场景。归档目录用于追溯，新增步骤以当前阶段指引为准。

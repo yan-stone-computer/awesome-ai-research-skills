@@ -7,6 +7,8 @@ description: 学术展示与成果交付。用于论文 LaTeX/PDF/DOCX 排版、
 
 生成文档时，表格默认使用[三线表](../../references/document-tables.md)，只保留顶线、表头下横线和底线。用户指定其他格式或模板时按其要求执行。
 
+构建最终文档前对已登记的主张做[证据检查](../../references/verification.md#trace)。逐项确认版本一致后再导出。导出后检查表格、图注和正文中的数字能否回到同一份输入。
+
 涉及科研代码、Notebook、实验配置或据此得出的数字时，先执行[科研代码交叉审查](../research-code-review/SKILL.md)，按[项目用途](../../references/project-routes.md)选工具。未通过前，受影响的结论保留为待核查。
 
 同一科学内容可按读者重新组织，但不能改变事实和证据边界。

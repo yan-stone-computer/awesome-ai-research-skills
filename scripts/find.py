@@ -1,8 +1,30 @@
-"""Query the offline discovery snapshot without loading it into the model."""
+"""Find research tools offline. Show tested integrations before unreviewed leads."""
 
 import argparse
 import json
 from pathlib import Path
+
+CATALOG = Path(__file__).resolve().parents[1] / "catalog"
+
+
+def select(projects, tested, term="", stage=None, only_tested=False):
+    key = term.casefold()
+    results = []
+    for item in projects:
+        name = item["repo"]
+        proof = tested.get(name)
+        if only_tested and not proof:
+            continue
+        if stage and stage not in item["stages"] and not (proof and proof[0] == stage):
+            continue
+        words = [name, *item["stages"], *item.get("topics", []), *(proof or [])]
+        if not any(key in word.casefold() for word in words):
+            continue
+        results.append(item)
+    return sorted(
+        results,
+        key=lambda p: (p["repo"] not in tested, "seed" not in p["stages"], -p["stars"]),
+    )
 
 
 def main():
@@ -18,26 +40,30 @@ def main():
             "review",
             "research",
             "seed",
+            "linked",
         ],
     )
+    parser.add_argument("--tested", action="store_true")
     parser.add_argument("--limit", type=int, default=12)
     args = parser.parse_args()
-    data = json.loads(
-        (Path(__file__).resolve().parents[1] / "catalog/github.json").read_text(
-            encoding="utf-8"
-        )
-    )
-    matches = [
-        p
-        for p in data["projects"]
-        if args.term.casefold() in p["repo"].casefold()
-        and (not args.stage or args.stage in p["stages"])
-    ]
+    data = json.loads((CATALOG / "github.json").read_text(encoding="utf-8"))
+    tested = json.loads((CATALOG / "tested.json").read_text(encoding="utf-8"))
+    matches = select(data["projects"], tested, args.term, args.stage, args.tested)
     print(
-        data["completed"], len(matches), "candidates. Check fit and license before use."
+        data["completed"], len(matches), "matches. Verify fit and licenses before use."
     )
     for p in matches[: max(0, args.limit)]:
-        print(p["stars"], p["license"] or "UNKNOWN", "https://github.com/" + p["repo"])
+        name = p["repo"]
+        license_label = (
+            p["license"]
+            if p["license"] not in {None, "NOASSERTION"}
+            else "CHECK_LICENSE"
+        )
+        print(p["stars"], license_label, "https://github.com/" + name)
+        if name in tested:
+            print("  tested:", *tested[name][1:])
+        else:
+            print("  candidate:", ", ".join(p["stages"]))
 
 
 if __name__ == "__main__":

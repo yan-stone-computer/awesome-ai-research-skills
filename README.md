@@ -22,10 +22,14 @@
 
 ---
 
-## 3.0 版新增功能
+## 3.1 版科研核验
+
+- [本地核验指南](references/verification.md)提供四项检查。题录冲突留待裁决，双解析器核对 PDF 原句，pandas 和 DuckDB 检查跨组泄漏，文件变更后按主张定位复核范围。
+- [上游方法对照](references/method-updates.md)记录 9 个原始项目的版本与适用方法。5 个有更新，4 个版本未变。另加入固定预算实验、分支筛选和逐条裁定返修意见的做法。
+- 运行 `python scripts/find.py --tested` 查看实测工具。用 `python scripts/find.py --stage literature` 查看文献方向的候选。
 
 - 生成文档默认使用[三线表](references/document-tables.md)。用户指定其他样式或模板时，以用户要求为准。
-- [科研项目索引](catalog/README.md)收录 3,483 个超过 500 星的 GitHub 候选。支持离线筛选、按阶段选择和增量恢复检索。
+- [科研项目索引](catalog/README.md)收录 5,047 个超过 500 星的 GitHub 候选。支持离线筛选、按阶段选择和增量恢复检索。
 - [科研代码交叉审查](skills/research-code-review/SKILL.md)贯穿实验、分析、绘图和论文核对。AI 检查实现，独立工具执行静态检查和行为测试，再从原始输入复算关键数字。
 - [工具选择指南](references/project-routes.md)涵盖 Python、R、JS/TS、Shell 和 C++。缺少测试、运行失败、数据泄漏或重复样本都要明确记录。
 - 旧项目名为 Aletheia Research。升级后使用新的插件名和主技能名，原有阶段命令保持有效。请避免同时启用新旧两套插件。
@@ -60,6 +64,8 @@ git clone https://github.com/yan-stone-computer/awesome-ai-research-skills.git "
 ```text
 Use $awesome-ai-research-skills to turn my research question into a falsifiable study plan.
 ```
+
+[查看 3.1 验收记录](reviews/round-06-integration.md)
 
 ## 在本地复验
 

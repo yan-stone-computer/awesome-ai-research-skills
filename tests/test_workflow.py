@@ -63,9 +63,7 @@ def test_catalog():
         p["repo"] for p in projects
     }
     assert all(
-        q in data["queries"]
-        for terms in discover.QUERIES.values()
-        for q in terms.split("|")
+        q in data["queries"] for terms in discover.QUERIES.values() for q in terms
     )
 
 

@@ -1,0 +1,143 @@
+[
+  {
+    "repo": "Imbad0202/academic-research-skills-codex",
+    "original": "Imbad0202/academic-research-skills-codex",
+    "original_pin": "82725acb393c4410ac6f47634a7f51b40a162fa4",
+    "head": "d6cf0d8b29a7de56dad4bee84e75cfdff0028f3a",
+    "stars": 16305,
+    "license": "NOASSERTION",
+    "date": "2026-12-29T13:26:39Z",
+    "ahead": 13,
+    "behind": 0,
+    "status": "ahead",
+    "inspected": [
+      "plugins/ars-codex/skills/academic-research-suite/ars/academic-paper-reviewer/WORKFLOW.md",
+      "plugins/ars-codex/skills/academic-research-suite/ars/academic-paper-reviewer/references/review_panel_provenance_protocol.md"
+    ]
+  },
+  {
+    "repo": "wanshuiyin/Auto-claude-code-research-in-sleep",
+    "original": "wanshuiyin/Auto-claude-code-research-in-sleep",
+    "original_pin": "8f493923f28c3f991dcca1287db97aa780d0969b",
+    "head": "a8fa389fc7a5b92c9c65cb59401f3baa89ee60a0",
+    "stars": 21601,
+    "license": "MIT",
+    "date": "2026-12-30T08:55:20Z",
+    "ahead": 271,
+    "behind": 0,
+    "status": "ahead",
+    "inspected": [
+      "skills/experiment-audit/SKILL.md",
+      "skills/experiment-bridge/SKILL.md",
+      "skills/citation-audit/SKILL.md"
+    ]
+  },
+  {
+    "repo": "HKUSTDial/Supervisor-Skills",
+    "original": "HKUSTDial/Supervisor-Skills",
+    "original_pin": "4bd3fef393e5ffc891c74309a5ef6c5ad3ad12c8",
+    "head": "30759eb2fb907f7263cbae40e2d9720f5294a526",
+    "stars": 15780,
+    "license": "NOASSERTION",
+    "date": "2026-12-16T11:56:56Z",
+    "ahead": 25,
+    "behind": 0,
+    "status": "ahead",
+    "inspected": [
+      "others/rebuttal-guidance/SKILL.md",
+      "others/drawio-reconstruction/SKILL.md"
+    ]
+  },
+  {
+    "repo": "Yuan1z0825/nature-skills",
+    "original": "Yuan1z0825/nature-skills",
+    "original_pin": "a1a8220366e82ecd8584ea3d7f46cb3969f4b018",
+    "head": "912dda8ff4c4fed4f1518a52504cb903bd3c83eb",
+    "stars": 58823,
+    "license": "Apache-2.0",
+    "date": "2027-01-01T04:17:07Z",
+    "ahead": 89,
+    "behind": 0,
+    "status": "ahead",
+    "inspected": [
+      "skills/nature-paper-card/SKILL.md",
+      "skills/nature-citation/static/core/principles.md",
+      "skills/nature-figure/SKILL.md"
+    ]
+  },
+  {
+    "repo": "WUBING2023/PaperSpine",
+    "original": "WUBING2023/PaperSpine",
+    "original_pin": "42312b8d9c76ab25990cddfd76e3622276854118",
+    "head": "fc38fab29c0f744c601fa41a07bd665c8ca8b4be",
+    "stars": 6808,
+    "license": "MIT",
+    "date": "2026-12-07T02:02:58Z",
+    "ahead": 43,
+    "behind": 0,
+    "status": "ahead",
+    "inspected": [
+      "dist/codex/skills/paper-spine/references/figure-reference-mapping.md"
+    ]
+  },
+  {
+    "repo": "LigphiDonk/academic-figure-generator",
+    "original": "LigphiDonk/academic-figure-generator",
+    "original_pin": "0a2bec6bb56d6b47143a81909f8d818716bdcbab",
+    "head": "0a2bec6bb56d6b47143a81909f8d818716bdcbab",
+    "stars": 3307,
+    "license": "MIT",
+    "date": "2026-03-27T02:59:58Z",
+    "status": "identical",
+    "ahead": 0,
+    "behind": 0,
+    "inspected": [
+      "README.md"
+    ]
+  },
+  {
+    "repo": "Master-cai/Research-Paper-Writing-Skills",
+    "original": "Master-cai/Research-Paper-Writing-Skills",
+    "original_pin": "77e7c2c1ba06f7d71844873147665437a03aac1b",
+    "head": "77e7c2c1ba06f7d71844873147665437a03aac1b",
+    "stars": 9331,
+    "license": "MIT",
+    "date": "2026-06-23T02:28:54Z",
+    "status": "identical",
+    "ahead": 0,
+    "behind": 0,
+    "inspected": [
+      "README.md"
+    ]
+  },
+  {
+    "repo": "Orchestra-Research/AI-Research-SKILLs",
+    "original": "Orchestra-Research/AI-Research-SKILLs",
+    "original_pin": "773a52944ba4747a18bd4ae9ade53fff041adcbc",
+    "head": "773a52944ba4747a18bd4ae9ade53fff041adcbc",
+    "stars": 15569,
+    "license": "MIT",
+    "date": "2026-06-16T01:36:40Z",
+    "status": "identical",
+    "ahead": 0,
+    "behind": 0,
+    "inspected": [
+      "README.md"
+    ]
+  },
+  {
+    "repo": "Weizhena/Deep-Research-skills",
+    "original": "Weizhena/Deep-Research-skills",
+    "original_pin": "6ce38f60e3f8b22502c29873f96503a4e0c5addb",
+    "head": "6ce38f60e3f8b22502c29873f96503a4e0c5addb",
+    "stars": 2822,
+    "license": "MIT",
+    "date": "2026-08-23T03:25:07Z",
+    "status": "identical",
+    "ahead": 0,
+    "behind": 0,
+    "inspected": [
+      "README.md"
+    ]
+  }
+]

@@ -7,6 +7,8 @@ description: Awesome AI Research Skills 总控。用于启动、续跑或跨阶�
 
 生成文档时，表格默认使用[三线表](../../references/document-tables.md)，只保留顶线、表头下横线和底线。用户指定其他格式或模板时按其要求执行。
 
+先查已有交付物，直接进入最早缺证的步骤。按[上游方法对照](../../references/method-updates.md)组合互补做法。文献用题录和原文定位，实验先核对划分，交付前检查证据是否更新。
+
 涉及科研代码、Notebook、实验配置或据此得出的数字时，先执行[科研代码交叉审查](../research-code-review/SKILL.md)，按[项目用途](../../references/project-routes.md)选工具。未通过前，受影响的结论保留为待核查。
 
 把研究组织成四条 lane：`FRAME → BUILD → COMMUNICATE → CHALLENGE`。

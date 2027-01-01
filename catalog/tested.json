@@ -1,0 +1,62 @@
+{
+  "alibaba/open-code-review": [
+    "review",
+    "Delegate 审查差异和规则，宿主助手复核差异",
+    "ocr delegate preview / rule"
+  ],
+  "astral-sh/ruff": [
+    "review",
+    "检查 Python 静态问题",
+    "scripts/review.py"
+  ],
+  "python/mypy": [
+    "review",
+    "核对类型与调用接口",
+    "scripts/review.py"
+  ],
+  "pytest-dev/pytest": [
+    "review",
+    "验证行为与回归",
+    "scripts/review.py"
+  ],
+  "HypothesisWorks/hypothesis": [
+    "review",
+    "生成边界反例",
+    "tests/test_workflow.py"
+  ],
+  "pandas-dev/pandas": [
+    "analysis",
+    "按组归并和成对读取",
+    "scripts/paired.py"
+  ],
+  "numpy/numpy": [
+    "analysis",
+    "重算差值与均值",
+    "scripts/paired.py"
+  ],
+  "scipy/scipy": [
+    "analysis",
+    "核对样本标准误",
+    "scripts/paired.py"
+  ],
+  "duckdb/duckdb": [
+    "experiments",
+    "交叉核对样本重复和跨集合实体",
+    "scripts/split_audit.py"
+  ],
+  "rapidfuzz/RapidFuzz": [
+    "literature",
+    "查找题名相近的不同版本",
+    "scripts/literature.py triage"
+  ],
+  "py-pdf/pypdf": [
+    "literature",
+    "核对原文所在 PDF 页",
+    "scripts/literature.py locate"
+  ],
+  "pymupdf/PyMuPDF": [
+    "literature",
+    "交叉提取页内原句",
+    "scripts/literature.py locate"
+  ]
+}

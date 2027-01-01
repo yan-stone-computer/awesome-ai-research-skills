@@ -7,6 +7,8 @@ description: 科研进程与资产治理。用于长期项目状态、实验日�
 
 生成文档时，表格默认使用[三线表](../../references/document-tables.md)，只保留顶线、表头下横线和底线。用户指定其他格式或模板时按其要求执行。
 
+续跑时先用[证据检查](../../references/verification.md#trace)检查现有锚点。只重开受影响的主张和关联图表，记录为什么需要更新。不要直接用新哈希覆盖旧版本。
+
 涉及科研代码、Notebook、实验配置或据此得出的数字时，先执行[科研代码交叉审查](../research-code-review/SKILL.md)，按[项目用途](../../references/project-routes.md)选工具。未通过前，受影响的结论保留为待核查。
 
 让下一个会话能从真实状态继续，而不是从聊天记忆猜。
