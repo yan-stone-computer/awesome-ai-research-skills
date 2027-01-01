@@ -1,7 +1,7 @@
 interface:
-  display_name: "Aletheia Research"
+  display_name: "Awesome AI Research Skills"
   short_description: "Evidence-first STEM research and paper workflow"
   icon_small: "./assets/aletheia-mark.svg"
   icon_large: "./assets/aletheia-mark.svg"
   brand_color: "#17324D"
-  default_prompt: "Use $aletheia-research to turn my research question and materials into a reproducible evidence plan."
+  default_prompt: "Use $awesome-ai-research-skills to turn my research question and materials into a reproducible evidence plan."

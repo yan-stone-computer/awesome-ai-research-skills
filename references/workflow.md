@@ -1,4 +1,4 @@
-# Aletheia Research 编排协议
+# Awesome AI Research Skills 编排协议
 
 编排原则：证据先于文字，实验先于结论，评审先于交付。
 
@@ -40,7 +40,7 @@ claim_matrix.md
 
 ### 02 BUILD
 
-`experiment-protocol → experiment-operations → results-statistics`
+`experiment-protocol → experiment-operations → research-code-review → results-statistics`
 
 产物：
 
@@ -54,6 +54,7 @@ analysis.md
 
 关卡 B1：实验是否真的能区分主假设与替代解释？
 
+- 涉及代码时，[交叉审查](../skills/research-code-review/SKILL.md)覆盖实际版本并通过。结果分析和制图新增代码同样复审。
 - 基线公平且可复现。
 - 主指标、失败阈值和停止条件已锁定。
 - 原始日志、数据版本、种子和环境被保留。

@@ -1,0 +1,20 @@
+{
+  "name": "awesome-ai-research-skills",
+  "interface": {
+    "displayName": "Awesome AI Research Skills"
+  },
+  "plugins": [
+    {
+      "name": "awesome-ai-research-skills",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Research"
+    }
+  ]
+}

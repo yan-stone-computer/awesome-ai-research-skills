@@ -7,6 +7,7 @@
 | 检查对象 | 默认独立视角 |
 |---|---|
 | 选题与创新性 | Supervisor `idea-evaluator`、ARIS `novelty-check`/`kill-argument`、AI Research `rigor-reviewer`、第一性原理审计 |
+| 科研代码 | [科研代码交叉审查](../skills/research-code-review/SKILL.md)要求 AI、不同项目的工具检查与独立重算，工具数量不等于模型数量 |
 | 实验设计 | ARS `experiment-agent`、ARIS `experiment-plan`、AI Research `autoresearch`、目标领域技能 |
 | 统计与证据 | Nature `nature-statistics`、Nature `nature-paper-xray`、AI Research `rigor-reviewer` |
 | 论文叙事与清晰度 | PaperSpine、Research Paper Writing、AI Research `ml-paper-writing`、Supervisor `paper-writer` |

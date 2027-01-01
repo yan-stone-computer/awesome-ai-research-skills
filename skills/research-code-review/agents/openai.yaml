@@ -1,0 +1,4 @@
+interface:
+  display_name: "科研代码交叉审查"
+  short_description: "用多个独立工具复核实验代码、数据划分、指标实现和结果复现性"
+  default_prompt: "用 $research-code-review 审查本次实验实现，重算一个关键指标，报告覆盖范围与未决风险。"

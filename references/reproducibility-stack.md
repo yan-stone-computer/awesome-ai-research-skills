@@ -1,9 +1,8 @@
 # 可复现性补充栈
 
-以下项目用于补齐“代码、环境、数据、运行和产物”之间的复现链。uv、DVC、MLflow、
-Snakemake 和 nbconvert 已安装；先检测项目现有技术栈，再用最少的外部工具。
+以下项目用于补齐“代码、环境、数据、运行和产物”之间的复现链。[按任务](project-routes.md)选择工具。下表版本仅为旧环境记录，使用前重新核对。先检测项目现有技术栈，再用最少的外部工具。
 
-| 项目 | 本机版本 | 观察到的 GitHub Stars | 适用缺口 | 默认策略 |
+| 项目 | 历史环境 | 观察到的 GitHub Stars | 适用缺口 | 默认策略 |
 |---|---|---:|---|---|
 | [uv](https://github.com/astral-sh/uv) | 已安装 | 约 92k | Python 环境与依赖锁 | 优先 `uv lock` / `uv sync` |
 | [MLflow](https://github.com/mlflow/mlflow) | 3.18.0 | 约 29k | 实验参数、指标、模型与运行记录 | 项目未使用 W&B/TensorBoard 时使用 |
@@ -25,7 +24,7 @@ Snakemake 和 nbconvert 已安装；先检测项目现有技术栈，再用最�
 
 ## 调用方式
 
-DVC、MLflow、Snakemake、nbconvert 已由 `uv tool` 安装到用户级工具目录。优先直接调用：
+在项目环境中核对可用工具与版本。
 
 ```powershell
 dvc --version

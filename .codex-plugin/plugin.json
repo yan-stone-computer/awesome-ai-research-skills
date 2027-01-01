@@ -1,0 +1,37 @@
+{
+  "name": "awesome-ai-research-skills",
+  "version": "3.0.0",
+  "description": "Evidence-first STEM research with mandatory multi-tool review of research code.",
+  "author": {
+    "name": "yan-stone-computer"
+  },
+  "license": "Mixed-see-THIRD_PARTY_NOTICES.md",
+  "keywords": [
+    "research",
+    "code-review",
+    "reproducibility",
+    "citation",
+    "中文科研"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Awesome AI Research Skills",
+    "shortDescription": "Plan studies, review analysis code and trace claims to evidence.",
+    "longDescription": "Connect literature, protocols, experiments, code review, statistical checks, figures and manuscripts. Use local checks and a separate scientific review before relying on computed evidence.",
+    "developerName": "yan-stone-computer",
+    "category": "Research",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "设计一个有明确反例、基线和停止条件的实验。",
+      "交叉审查实验代码、数据划分和统计结果，列出未验证的结论。",
+      "逐项核对论文主张与引文、代码和原始结果。"
+    ],
+    "brandColor": "#17324D",
+    "composerIcon": "./assets/aletheia-mark.svg",
+    "logo": "./assets/aletheia-mark.svg"
+  }
+}

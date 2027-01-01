@@ -1,20 +1,22 @@
 ---
-name: aletheia-research
+name: awesome-ai-research-skills
 description: Evidence-first STEM research workflow for scoping questions, reviewing literature, designing and running reproducible experiments, analyzing results, writing papers, checking citations, cross-reviewing claims, revising manuscripts, and maintaining research state. Use for academic or engineering research that needs traceable evidence and explicit uncertainty, not for non-research writing or unsupported scientific claims.
 metadata:
   short-description: Evidence-first STEM research and paper workflow
 ---
 
-# Aletheia Research
+# Awesome AI Research Skills
 
 Organize research as `FRAME → BUILD → COMMUNICATE → CHALLENGE`. The outcome is a falsifiable question, reproducible evidence, and a paper whose claims match its artifacts—not a larger pile of documents.
+
+For research code, notebooks, experiment settings and computed claims, run [research-code-review](skills/research-code-review/SKILL.md) before accepting results. Require AI review, complementary checks from different projects and independent numerical evidence. Keep affected claims pending on incomplete coverage.
 
 ## First reads
 
 - For a new or cross-stage task, read [references/workflow.md](references/workflow.md).
 - For review or revision, read [references/cross-review-protocol.md](references/cross-review-protocol.md).
 - When facts, numbers, citations, or experiments matter, read [references/evidence-contract.md](references/evidence-contract.md).
-- For tool selection, read [references/stem-tooling.md](references/stem-tooling.md).
+- For project selection, read [project routes](references/project-routes.md). For connectors, read [references/stem-tooling.md](references/stem-tooling.md).
 - For source provenance and available methods, read [references/source-catalog.md](references/source-catalog.md) and only load the entries needed for the current stage.
 
 ## Route narrowly

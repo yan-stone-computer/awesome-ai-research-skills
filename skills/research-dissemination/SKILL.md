@@ -5,6 +5,8 @@ description: 学术展示与成果交付。用于论文 LaTeX/PDF/DOCX 排版、
 
 # 学术展示与成果转化
 
+涉及科研代码、Notebook、实验配置或据此得出的数字时，先执行[科研代码交叉审查](../research-code-review/SKILL.md)，按[项目用途](../../references/project-routes.md)选工具。未通过前，受影响的结论保留为待核查。
+
 同一科学内容可按读者重新组织，但不能改变事实和证据边界。
 
 ## 路由

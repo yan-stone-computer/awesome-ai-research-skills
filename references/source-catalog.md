@@ -4,7 +4,7 @@
 
 | 中文入口 | ASCII 名称 | 主要来源 | 合并理由 |
 |---|---|---|---|
-| Aletheia Orchestrator（科研总控） | `research-command` | ARS academic-pipeline、ARIS research-pipeline、AI Research autoresearch、Supervisor vibe-research | 四个项目都提供总控，但分别强于质量门禁、自动实验、双循环自主研究和导师式流程 |
+| Research Orchestrator（科研总控） | `research-command` | ARS academic-pipeline、ARIS research-pipeline、AI Research autoresearch、Supervisor vibe-research | 四个项目都提供总控，但分别强于质量门禁、自动实验、双循环自主研究和导师式流程 |
 | 选题定界与第一性原理审查 | `research-scoping` | Supervisor idea-evaluator、ARIS idea-discovery/refine/novelty/kill-argument、AI Research ideation、Deep Research | 合并发散、新颖性、可行性、致命缺陷和理工科选题 |
 | 文献全景与证据库 | `literature-map` | Deep Research、Nature academic search/downloader/literature pipeline、ARIS research-lit/search providers、Supervisor deep-research、ARS deep-research | 合并数据库检索、全文获取、去重、字段化调研和证据账本 |
 | 论文精读与证据综合 | `paper-deep-read` | Nature paper-xray/card/reader、ARIS research-wiki/alphaxiv/deepxiv、AI Research ARA compiler | 合并“读懂作者真实路径”和结构化知识沉淀 |

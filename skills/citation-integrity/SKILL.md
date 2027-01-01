@@ -5,6 +5,8 @@ description: 引用核验与学术完整性。用于核验文献存在性、DOI/
 
 # 引用核验与学术完整性
 
+涉及科研代码、Notebook、实验配置或据此得出的数字时，先执行[科研代码交叉审查](../research-code-review/SKILL.md)，按[项目用途](../../references/project-routes.md)选工具。未通过前，受影响的结论保留为待核查。
+
 引用有两层：文献存在，且文献真的支持当前这句话。
 
 ## 核验顺序

@@ -1,9 +1,11 @@
 ---
 name: research-command
-description: Aletheia Research 总控。用于启动、续跑或跨阶段推进理工科研究，在选题、文献、实验、分析、写作、评审和交付之间做最小路由；单点任务直接使用具体阶段技能。
+description: Awesome AI Research Skills 总控。用于启动、续跑或跨阶段推进理工科研究，在选题、文献、实验、分析、写作、评审和交付之间做最小路由；单点任务直接使用具体阶段技能。
 ---
 
-# Aletheia Research 总控
+# Awesome AI Research Skills 总控
+
+涉及科研代码、Notebook、实验配置或据此得出的数字时，先执行[科研代码交叉审查](../research-code-review/SKILL.md)，按[项目用途](../../references/project-routes.md)选工具。未通过前，受影响的结论保留为待核查。
 
 把研究组织成四条 lane：`FRAME → BUILD → COMMUNICATE → CHALLENGE`。
 目标是可证伪实验、证据绑定论文和可保留的学术分歧，而不是生成更多文档。

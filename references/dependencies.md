@@ -7,9 +7,7 @@
 - LaTeX：优先使用 `latex@openai-bundled` 的 `latex-doctor` 与 `latex-compile`；已有 Tectonic/TeX Live/MacTeX 时不要重复安装。
 - Zotero、Consensus、PDF、DOCX、表格、演示与 GitHub 通过已安装连接器提供。
 - NVIDIA GPU/CUDA 实验通过 `nvidia@openai-api-curated` 接入；没有 GPU 时只做方案和模拟尺寸估算。
-- 已安装复现栈：`uv`、DVC 3.67.1、MLflow 3.18.0、Snakemake 9.27.1、nbconvert 7.17.2。
-  Quarto 未安装，仅作为现有报告工具不足时的评估项。详见
-  [reproducibility-stack.md](reproducibility-stack.md)。
+- Python 审核使用 Ruff、mypy 和 pytest。成对重算另需 NumPy、pandas 与 SciPy。先检查当前环境，复现工具按需选择，详见 [reproducibility-stack.md](reproducibility-stack.md)。
 
 ## 可选
 

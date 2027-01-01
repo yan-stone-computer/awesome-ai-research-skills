@@ -1,18 +1,18 @@
 <p align="center">
-  <img src="assets/aletheia-mark.svg" width="120" alt="Aletheia Research">
+  <img src="assets/aletheia-mark.svg" width="120" alt="Awesome AI Research Skills">
 </p>
 
-<h1 align="center">Aletheia Research</h1>
+<h1 align="center">Awesome AI Research Skills</h1>
 
 <p align="center">
-  <strong>不是让 AI 多写几页，而是让每个结论都能被追踪、复现和反驳。</strong>
+  <strong>从选题到论文，让每个计算结果都经得起代码审查和独立复算。</strong>
 </p>
 
 <p align="center">
-  <a href="#-30-秒开始"><img src="https://img.shields.io/badge/Codex-Skill-17324D" alt="Codex Skill"></a>
-  <a href="SKILL.md"><img src="https://img.shields.io/badge/Capabilities-14-B84A3A" alt="14 capabilities"></a>
+  <a href="#安装"><img src="https://img.shields.io/badge/Codex-Skill-17324D" alt="Codex Skill"></a>
+  <a href="SKILL.md"><img src="https://img.shields.io/badge/Capabilities-15-B84A3A" alt="15 capabilities"></a>
   <a href="THIRD_PARTY_NOTICES.md"><img src="https://img.shields.io/badge/License-Mixed-C58A2B" alt="Mixed license"></a>
-  <a href="https://github.com/yan-stone-computer/aletheia-research-skill"><img src="https://img.shields.io/badge/GitHub-Repository-24292F" alt="GitHub"></a>
+  <a href="https://github.com/yan-stone-computer/awesome-ai-research-skills"><img src="https://img.shields.io/badge/GitHub-Repository-24292F" alt="GitHub"></a>
 </p>
 
 <p align="center">
@@ -22,63 +22,65 @@
 
 ---
 
-## 为什么不是又一个“论文润色 Prompt”？
+## 3.0 版新增功能
 
-科研 Agent 最危险的失败，不是句子不够漂亮，而是：
+- [科研项目索引](catalog/README.md)收录 3,483 个超过 500 星的 GitHub 候选。支持离线筛选、按阶段选择和增量恢复检索。
+- [科研代码交叉审查](skills/research-code-review/SKILL.md)贯穿实验、分析、绘图和论文核对。AI 检查实现，独立工具执行静态检查和行为测试，再从原始输入复算关键数字。
+- [工具选择指南](references/project-routes.md)涵盖 Python、R、JS/TS、Shell 和 C++。缺少测试、运行失败、数据泄漏或重复样本都要明确记录。
+- 旧项目名为 Aletheia Research。升级后使用新的插件名和主技能名，原有阶段命令保持有效。请避免同时启用新旧两套插件。
 
-- 文献看起来真实，却不存在；
-- 实验写得完整，却没有运行过；
-- 图表很精致，却和数据对不上；
-- 审稿意见很丰富，却只是在复述作者；
-- 一轮轮修改后，核心主张反而更不可证伪。
+## 安装
 
-**Aletheia Research 把“证据”放在“表达”之前。**
-
-它要求每次推进都回答四个问题：
-
-1. 核心问题是否成立？
-2. 最强反例是什么？
-3. 当前证据能否区分主假设与替代解释？
-4. 如果失败，会留下什么可观测痕迹？
-
-回答不了，就退回问题定义，而不是用语言掩盖。
-
-## 🧭 四条科研轨道
-
-```mermaid
-flowchart LR
-    F["FRAME<br/>问题 · 文献 · 可证伪性"] --> B["BUILD<br/>协议 · 实验 · 复现"]
-    B --> C["COMMUNICATE<br/>图表 · 论文 · 引用"]
-    C --> H["CHALLENGE<br/>交叉审稿 · 返修"]
-    H --> F
-```
-
-| Gate | 必须通过什么 |
-|---|---|
-| **F1** | 问题可证伪、最近邻工作明确、最强反例已列出 |
-| **B1** | 基线公平、协议可复现、原始结果保留 |
-| **C1** | Claim、图表、引用和正文一致 |
-| **H1** | 完成独立挑战；CRITICAL 问题已修复、缩小或停止 |
-
-## ⚡ 30 秒开始
-
-### Windows
-
-```powershell
-git clone https://github.com/yan-stone-computer/aletheia-research-skill.git "$env:USERPROFILE\.codex\skills\aletheia-research"
-```
-
-### macOS / Linux
+### Codex 插件
 
 ```bash
-git clone https://github.com/yan-stone-computer/aletheia-research-skill.git "$HOME/.codex/skills/aletheia-research"
+codex plugin marketplace add yan-stone-computer/awesome-ai-research-skills
+codex plugin add awesome-ai-research-skills@awesome-ai-research-skills
+```
+
+新会话中用 `$research-command` 启动研究，或直接调用 `$research-code-review`。插件与以下独立 Skill 任选一种安装。
+
+### 独立 Skill
+
+#### Windows
+
+```powershell
+git clone https://github.com/yan-stone-computer/awesome-ai-research-skills.git "$env:USERPROFILE\.codex\skills\awesome-ai-research-skills"
+```
+
+#### macOS / Linux
+
+```bash
+git clone https://github.com/yan-stone-computer/awesome-ai-research-skills.git "$HOME/.codex/skills/awesome-ai-research-skills"
 ```
 
 然后在新开的 Codex 对话中直接说：
 
 ```text
-Use $aletheia-research to turn my research question into a falsifiable study plan.
+Use $awesome-ai-research-skills to turn my research question into a falsifiable study plan.
 ```
+
+## 在本地复验
+
+使用独立的 Python 3.10+ 环境。以下命令在本仓库根目录执行，每次复验使用新报告路径。仅在可信项目中运行测试。报告会记录命令、文件哈希及工具输出，分享前先检查敏感信息。
+
+```bash
+python -m pip install -r requirements-check.txt
+python scripts/review.py scripts --tests tests --output ../checks-001.json
+```
+
+脚本只运行 Ruff、mypy 和 pytest。AI 评审另需 [OCR CLI](https://github.com/alibaba/open-code-review) 和宿主助手。默认采用 Delegate。自动检查全部通过后，AI 和科学复核状态仍为 pending。GitHub Actions 同步运行本地检查。
+
+例如两个种子的结果表中，第二个种子有两条记录。直接按行求均值会让它获得双倍权重。`python scripts/paired.py results.csv` 会拒绝重复 ID，提示研究者先核实配对单位和缺失运行。
+
+## 科研工作流
+
+| 阶段 | 通过条件 |
+|---|---|
+| FRAME · 定义问题 | 形成可证伪问题，找出最近邻工作和最强反例 |
+| BUILD · 建立证据 | 基线公平，保留原始结果，代码经过审查，关键指标能独立复算 |
+| COMMUNICATE · 撰写 | 每个核心主张能回到数据、图表或原文 |
+| CHALLENGE · 交叉评审 | 分开审查贡献与方法，复验修复并说明残余风险 |
 
 ## 🧪 可以直接这样用
 
@@ -89,14 +91,14 @@ Use $aletheia-research to turn my research question into a falsifiable study pla
 **选题与文献**
 
 ```text
-用 $aletheia-research 判断这个方向值不值得做，
+用 $awesome-ai-research-skills 判断这个方向值不值得做，
 列出最近邻工作、最强反例和最小可行实验。
 ```
 
 **实验复现**
 
 ```text
-用 $aletheia-research 设计对照实验，
+用 $awesome-ai-research-skills 设计对照实验，
 先给失败标准和日志清单，再写代码。
 ```
 
@@ -106,14 +108,14 @@ Use $aletheia-research to turn my research question into a falsifiable study pla
 **论文与图表**
 
 ```text
-用 $aletheia-research 把我的结果整理成论文叙事，
+用 $awesome-ai-research-skills 把我的结果整理成论文叙事，
 每个 Claim 绑定证据、图表和引用。
 ```
 
 **模拟审稿**
 
 ```text
-用 $aletheia-research 从审稿人视角攻击我的方法、
+用 $awesome-ai-research-skills 从审稿人视角攻击我的方法、
 基线、统计和结论，按拒稿风险排序。
 ```
 
@@ -121,7 +123,7 @@ Use $aletheia-research to turn my research question into a falsifiable study pla
 </tr>
 </table>
 
-## 🧰 14 个内置能力
+## 🧰 15 个内置能力
 
 | 阶段 | 能力 | 解决什么 |
 |---|---|---|
@@ -131,6 +133,7 @@ Use $aletheia-research to turn my research question into a falsifiable study pla
 | 精读 | `paper-deep-read` | 公式、方法、实验结果与边界 |
 | 设计 | `experiment-protocol` | 假设转可证伪实验 |
 | 执行 | `experiment-operations` | GPU、训练、评估、复现与监控 |
+| 代码 | [research-code-review](skills/research-code-review/SKILL.md) | AI 审查、多工具检查、独立重算和复验 |
 | 分析 | `results-statistics` | 误差、消融、替代解释与统计报告 |
 | 图表 | `academic-figures` | 数据图、机制图、多面板与视觉审计 |
 | 写作 | `manuscript-craft` | 叙事、章节、压缩与改写 |
@@ -160,10 +163,12 @@ Use $aletheia-research to turn my research question into a falsifiable study pla
 ## 📦 项目结构
 
 ```text
-aletheia-research/
+awesome-ai-research-skills/
+├── catalog/               # 可查询的 GitHub 项目快照
+├── scripts/               # 查询、刷新、审核和配对重算
 ├── SKILL.md               # 唯一入口与渐进式路由
 ├── agents/openai.yaml     # Codex UI 元数据
-├── skills/                # 14 个阶段能力
+├── skills/                # 15 个阶段能力
 ├── references/            # 工作流、证据契约、工具和来源目录
 ├── sources/licenses/      # 第三方许可证原文
 ├── sources/               # 上游方法快照，便于审计
@@ -193,5 +198,5 @@ aletheia-research/
 
 <p align="center">
   <strong>把科研从“生成文本”变成“积累可验证证据”。</strong><br>
-  <code>$aletheia-research</code>
+  <code>$awesome-ai-research-skills</code>
 </p>

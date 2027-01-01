@@ -5,6 +5,8 @@ description: 统计分析与结果归因。用于分析原始结果、检查统�
 
 # 统计分析与结果归因
 
+涉及科研代码、Notebook、实验配置或据此得出的数字时，先执行[科研代码交叉审查](../research-code-review/SKILL.md)，按[项目用途](../../references/project-routes.md)选工具。未通过前，受影响的结论保留为待核查。
+
 从原始结果出发，不从想要的结论出发。
 
 ## 工作流
