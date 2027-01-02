@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="34" viewBox="0 0 96 34" role="img" aria-label="PAPERS">
+  <rect width="96" height="34" rx="5" fill="#6545d6"/>
+  <g transform="translate(11 8.5) scale(.71)" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></g>
+  <text x="58.5" y="21" font-family="Arial,Helvetica,DejaVu Sans,sans-serif" font-size="11" font-weight="bold" letter-spacing=".6" fill="white" text-anchor="middle">PAPERS</text>
+</svg>

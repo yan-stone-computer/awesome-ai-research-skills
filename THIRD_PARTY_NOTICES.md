@@ -1,5 +1,15 @@
 # Third-Party Notices
 
+## License scope · 许可范围
+
+[MITNC-1.0](LICENSE) 适用于本项目有权许可的原创代码、文档及图形。第三方内容及改编中沿用的材料、外部数据与论文均保留原许可或权利。`assets/papers/` 中的图例仅获准在本项目中展示，权利归各论文作者或相应权利人。使用或再分发时请分别核对许可，尤其是 CC BY-NC 与 CC BY-NC-SA 的非商业限制。
+
+[MITNC-1.0](LICENSE) covers original code, documentation and artwork to the extent the project holds the rights. Third-party works, including material incorporated into adaptations, external datasets and papers retain their own terms. The excerpts in `assets/papers/` are shown here for illustration only and remain the property of their respective rights holders. Check each applicable license before reuse or redistribution, including the noncommercial terms of CC BY-NC and CC BY-NC-SA.
+
+License template · [The Shop, MIT + NO CLAUDE 1.0](https://github.com/the-shop/mitnc/blob/main/versions/MITNC-1.0/LICENSE)
+
+## Bundled sources · 收录来源
+
 本插件把下列项目的技能内容按其许可证保留并重新组织。各源目录保留原始 `SKILL.md` 以便审计。仓库与许可证正文见 `sources/licenses/`。
 
 | 项目 | Commit | License |
