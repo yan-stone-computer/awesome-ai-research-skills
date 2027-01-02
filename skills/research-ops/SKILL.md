@@ -5,6 +5,8 @@ description: 科研进程与资产治理。用于长期项目状态、实验日�
 
 # 科研进程与资产治理
 
+按[反馈记录](../../references/paper-delivery.md#regression)保存本项目的已确认要求、覆盖数和剩余疑点。归档冻结数据版本、命令、阈值、图表到结果的映射、最终清单和运行状态。跨项目仅迁移方法。
+
 润色与去 AI 味遵守[保义润色](../academic-humanizer/SKILL.md)，保留原意、数据和结论强度。只有评审先指出问题且原始证据核实后，才可按[更正流程](../../references/studio.md#correction)另存新版本。图表走[现有绘图技能与视觉复核](../academic-figures/SKILL.md)。
 
 生成文档时，表格默认使用[三线表](../../references/document-tables.md)，只保留顶线、表头下横线和底线。用户指定其他格式或模板时按其要求执行。

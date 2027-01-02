@@ -5,6 +5,8 @@ description: 论文架构与写作。用于从证据搭叙事、拟大纲、写 
 
 # 论文架构与写作
 
+实证稿先界定贡献类型，按[复验记录](../../references/empirical.md#review)说明最近工作、强对照与未覆盖情形。中英文摘要共同保留配置、时间范围、跨种子反转及主要限制。阈值表注交代显示精度和计算原值。每个结果数字回到冻结产物。
+
 润色与去 AI 味遵守[保义润色](../academic-humanizer/SKILL.md)，保留原意、数据和结论强度。只有评审先指出问题且原始证据核实后，才可按[更正流程](../../references/studio.md#correction)另存新版本。图表走[现有绘图技能与视觉复核](../academic-figures/SKILL.md)。
 
 生成文档时，表格默认使用[三线表](../../references/document-tables.md)，只保留顶线、表头下横线和底线。用户指定其他格式或模板时按其要求执行。

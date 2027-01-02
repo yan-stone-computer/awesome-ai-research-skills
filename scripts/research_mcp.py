@@ -176,7 +176,7 @@ def dispatch(req):
         result = {
             "protocolVersion": version if version in VERSIONS else VERSIONS[-1],
             "capabilities": {"tools": {"listChanged": False}},
-            "serverInfo": {"name": "research-studio", "version": "3.2.0"},
+            "serverInfo": {"name": "research-studio", "version": "3.3.0"},
         }
     elif method == "ping":
         result = {}

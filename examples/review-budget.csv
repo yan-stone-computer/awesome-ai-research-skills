@@ -1,0 +1,8 @@
+window,sample_id,score,label
+day1,a,0.9,1
+day1,b,0.8,0
+day1,c,0.8,1
+day1,d,0,1
+day2,e,0.2,0
+day2,f,0.1,1
+day2,g,0,0

@@ -5,6 +5,8 @@ description: Awesome AI Research Skills 总控。用于启动、续跑或跨阶�
 
 # Awesome AI Research Skills 总控
 
+一轮完成实证论文时，先区分课程设计、复现与投稿要求。按[实证设计](../../references/empirical.md)锁定决策、基线、切分和复验方法，交付前按[模板与返修检查](../../references/paper-delivery.md)验收。反馈涉及单点时排查同类对象，复查此前确认项。只收到评价时先核对证据层级，不能替原论文宣称已复验。
+
 润色与去 AI 味遵守[保义润色](../academic-humanizer/SKILL.md)，保留原意、数据和结论强度。只有评审先指出问题且原始证据核实后，才可按[更正流程](../../references/studio.md#correction)另存新版本。图表走[现有绘图技能与视觉复核](../academic-figures/SKILL.md)。
 
 生成文档时，表格默认使用[三线表](../../references/document-tables.md)，只保留顶线、表头下横线和底线。用户指定其他格式或模板时按其要求执行。

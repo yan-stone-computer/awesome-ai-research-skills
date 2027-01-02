@@ -15,6 +15,8 @@ Default to [three-line tables](references/document-tables.md) in generated docum
 
 For manuscript edits, use [academic-humanizer](skills/academic-humanizer/SKILL.md). Preserve meaning and data. Only a specific review finding verified against original evidence may open a [separate correction](references/studio.md#correction). Keep the source intact. For figures reuse existing tools through [academic-figures](skills/academic-figures/SKILL.md). See [local MCP tools](references/studio.md).
 
+For empirical papers, use the [study and decision checks](references/empirical.md) before training. Match the primary metric to the actual decision. For DOCX, WPS, template delivery or revisions, use the [render and regression checklist](references/paper-delivery.md). Inspect every instance of a reported defect and recheck previously confirmed requirements. Distinguish comments based on a summary from direct inspection and independent replication.
+
 ## Start from the available evidence
 
 - For an existing bibliography, PDF, split manifest or changed artifact, use the relevant [local check](references/verification.md). A matching quote establishes location only. A stable hash establishes file identity only.

@@ -5,6 +5,8 @@ description: 统计分析与结果归因。用于分析原始结果、检查统�
 
 # 统计分析与结果归因
 
+对排序与复核预算按[决策规则](../../references/empirical.md#decision)复算，区分逐笔报警与分批排名。按[不确定性检查](../../references/empirical.md#uncertainty)覆盖主业务指标、抽样失败、块长、重训与跨期变异。解释反向指标时查并列、零分和逐例分歧。事后解释单列。
+
 润色与去 AI 味遵守[保义润色](../academic-humanizer/SKILL.md)，保留原意、数据和结论强度。只有评审先指出问题且原始证据核实后，才可按[更正流程](../../references/studio.md#correction)另存新版本。图表走[现有绘图技能与视觉复核](../academic-figures/SKILL.md)。
 
 生成文档时，表格默认使用[三线表](../../references/document-tables.md)，只保留顶线、表头下横线和底线。用户指定其他格式或模板时按其要求执行。

@@ -73,6 +73,19 @@ git clone https://github.com/yan-stone-computer/awesome-ai-research-skills.git "
 - 架构图可用 ARIS FigureSpec 导出 SVG，已有文件按需走 Draw.io 或 Visio。原生 VSDX 需要可用的 Visio 环境。缺少视觉工具时，交付记录会注明尚未完成的检查。
 - [本地 MCP](references/studio.md) 提供 `find_projects`、`figure_skill`、`figure_references` 和 `check_revision`。服务只读，搜索索引与比对文字均无需 API 密钥。访问上游预览图需要联网。
 
+## 实证研究与课程论文
+
+**固定两席，阈值却触发三次，应该汇报哪个结果？** [模拟记录](examples/review-budget.csv)第一天有两个样本在第二名并列。按预定 ID 顺序取两席命中一个。若同分顺序改变，可能命中两个。阈值 0.8 命中两个，代价是超额一次。固定名额时按周期报告排名结果，逐笔报警时另报真实工作量。
+
+- [实证设计与复核](references/empirical.md)区分固定配置和等预算调参，检查集内重复、跨集重合、标签延迟和时间外推。复核关键指标时分别说明测试构成、训练随机性和时间变化。
+- [论文交付](references/paper-delivery.md)覆盖模板继承、原生目录、分节页码、行内与编号公式、中英文摘要及全图核对。修复一处后，检查同类对象和已确认项。
+- [三个本地命令](references/verification.md#split)分别核对划分、复核预算和 DOCX 结构。结构检查后仍需打开最终文件核对分页、图注及公式。
+
+```bash
+python scripts/split_audit.py examples/time-split.csv
+python scripts/budget_audit.py examples/review-budget.csv --k 2 --threshold 0.8
+```
+
 ## 本地复验
 
 在仓库根目录、可信的独立 Python 环境中执行。每次使用新的报告文件名。分享报告前检查其中的路径和日志。

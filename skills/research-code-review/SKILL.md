@@ -5,6 +5,8 @@ description: 审查科研代码、Notebook、数据处理、实验配置、训�
 
 # 科研代码交叉审查
 
+时序和分组评价按[增强划分核查](../../references/verification.md#split)检查各集合及交集。有限容量任务用[预算复算](../../references/verification.md#budget)对照真实实现，特别检查同分、零分、阈值舍入、无正例和逐周期超额。对照脚本只验证它实际覆盖的规则。
+
 生成文档时，表格默认使用[三线表](../../references/document-tables.md)，只保留顶线、表头下横线和底线。用户指定其他格式或模板时按其要求执行。
 
 检查真实运行路径。将关键输出反查到原始输入、真值生成和归一化分母。对分组隔离的任务运行[重叠检查](../../references/verification.md#split)。确认测试确实调用了论文中报告的实现。

@@ -8,6 +8,8 @@
 
 已有草稿可直接用[保义润色](../skills/academic-humanizer/SKILL.md)，保留原意与数据。只有评审指出问题并核实原始证据后才可[另存更正](studio.md#correction)。绘图先找已有脚本和[相应技能](../skills/academic-figures/SKILL.md)，导出后再做视觉核对。
 
+实证论文先按[研究设计](empirical.md)确定证据能支持的结论。完整交付前用[模板与成品验收](paper-delivery.md)逐项复查。遇到单点反馈时，检查所有同类对象并重新验证已确认项，记录覆盖范围和未解决问题。
+
 ## 五种工作模式
 
 | 模式 | 适用请求 | 默认入口 | 默认停止点 |

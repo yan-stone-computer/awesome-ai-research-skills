@@ -5,6 +5,8 @@ description: 交叉审稿与第一性原理反驳。用于投稿前评审、红�
 
 # 交叉审稿与第一性原理反驳
 
+按[意见核对](../../references/empirical.md#review)区分课程完成度与投稿贡献。分开登记转述、原页目检、文内复算及原始数据重跑。不同评价中的图数、泄漏疑点和区间含义先找证据，无法判定就列最小验证。不得平均分数代替论证。
+
 润色与去 AI 味遵守[保义润色](../academic-humanizer/SKILL.md)，保留原意、数据和结论强度。只有评审先指出问题且原始证据核实后，才可按[更正流程](../../references/studio.md#correction)另存新版本。图表走[现有绘图技能与视觉复核](../academic-figures/SKILL.md)。
 
 生成文档时，表格默认使用[三线表](../../references/document-tables.md)，只保留顶线、表头下横线和底线。用户指定其他格式或模板时按其要求执行。

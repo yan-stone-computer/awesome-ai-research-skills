@@ -5,6 +5,8 @@ description: 返修、回复与重投。用于拆解审稿意见、规划补实�
 
 # 返修、回复与重投
 
+同类问题全查，只修改已证实的受影响处。使用[反馈与复验记录](../../references/paper-delivery.md#regression)逐项回查旧版确认项和新导出的成品。对评审建议先[核对证据与适用性](../../references/empirical.md#review)，单列不采纳的理由。
+
 润色与去 AI 味遵守[保义润色](../academic-humanizer/SKILL.md)，保留原意、数据和结论强度。只有评审先指出问题且原始证据核实后，才可按[更正流程](../../references/studio.md#correction)另存新版本。图表走[现有绘图技能与视觉复核](../academic-figures/SKILL.md)。
 
 生成文档时，表格默认使用[三线表](../../references/document-tables.md)，只保留顶线、表头下横线和底线。用户指定其他格式或模板时按其要求执行。
