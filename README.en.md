@@ -1,8 +1,4 @@
-<p align="center">
-  <img src="assets/aletheia-mark-preview.png" width="76" alt="">
-</p>
-
-<h1 align="center">Awesome AI Research Skills</h1>
+![Awesome AI Research Skills · From experiment logs to paper conclusions](assets/cover.svg)
 
 <p align="center"><strong>Trace every result back to its source.</strong></p>
 
