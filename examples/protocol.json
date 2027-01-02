@@ -1,0 +1,263 @@
+{
+  "title": "训练、验证与测试数据流",
+  "canvas": {
+    "width": 1080,
+    "height": 526
+  },
+  "style": {
+    "font_family": "Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif",
+    "font_size": 25,
+    "bg_color": "#FFFFFF",
+    "palette": [
+      "#214DA2",
+      "#19767d",
+      "#B44820",
+      "#8092ad"
+    ]
+  },
+  "labels": [
+    {
+      "x": 48,
+      "y": 51,
+      "text": "E",
+      "font_size": 22,
+      "color": "#2250BB",
+      "anchor": "start"
+    },
+    {
+      "x": 165,
+      "y": 52,
+      "text": "训练、选择与最终评价",
+      "font_size": 27,
+      "color": "#122241",
+      "anchor": "start"
+    },
+    {
+      "x": 1034,
+      "y": 51,
+      "text": "EXPERIMENT   /   DATA FLOW",
+      "font_size": 18,
+      "color": "#415775",
+      "anchor": "end"
+    },
+    {
+      "x": 540,
+      "y": 497,
+      "text": "实线表示各阶段的数据流，虚线表示前一阶段交付的模型或配置。",
+      "font_size": 22,
+      "color": "#415775",
+      "anchor": "middle"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "raw",
+      "label": "原始记录",
+      "x": 137,
+      "y": 275,
+      "width": 184,
+      "height": 108,
+      "shape": "rect",
+      "fill": "#f5f7fc",
+      "stroke": "#8092ad",
+      "text_color": "#132948",
+      "sublabel": "按时间划分"
+    },
+    {
+      "id": "x0",
+      "label": "训练集",
+      "x": 370,
+      "y": 134,
+      "width": 150,
+      "height": 77,
+      "shape": "rect",
+      "fill": "#f2f6ff",
+      "stroke": "#214DA2",
+      "text_color": "#132948",
+      "sublabel": ""
+    },
+    {
+      "id": "p0",
+      "label": "拟合预处理与模型",
+      "x": 644,
+      "y": 134,
+      "width": 262,
+      "height": 77,
+      "shape": "rect",
+      "fill": "#f2f6ff",
+      "stroke": "#214DA2",
+      "text_color": "#132948",
+      "sublabel": ""
+    },
+    {
+      "id": "y0",
+      "label": "候选模型",
+      "x": 938,
+      "y": 134,
+      "width": 187,
+      "height": 77,
+      "shape": "rect",
+      "fill": "#f2f6ff",
+      "stroke": "#214DA2",
+      "text_color": "#132948",
+      "sublabel": ""
+    },
+    {
+      "id": "x1",
+      "label": "验证集",
+      "x": 370,
+      "y": 275,
+      "width": 150,
+      "height": 77,
+      "shape": "rect",
+      "fill": "#edfaf8",
+      "stroke": "#19767d",
+      "text_color": "#132948",
+      "sublabel": ""
+    },
+    {
+      "id": "p1",
+      "label": "比较参数与阈值",
+      "x": 644,
+      "y": 275,
+      "width": 262,
+      "height": 77,
+      "shape": "rect",
+      "fill": "#edfaf8",
+      "stroke": "#19767d",
+      "text_color": "#132948",
+      "sublabel": ""
+    },
+    {
+      "id": "y1",
+      "label": "冻结方案",
+      "x": 938,
+      "y": 275,
+      "width": 187,
+      "height": 77,
+      "shape": "rect",
+      "fill": "#edfaf8",
+      "stroke": "#19767d",
+      "text_color": "#132948",
+      "sublabel": ""
+    },
+    {
+      "id": "x2",
+      "label": "测试集",
+      "x": 370,
+      "y": 416,
+      "width": 150,
+      "height": 77,
+      "shape": "rect",
+      "fill": "#fff6ef",
+      "stroke": "#B44820",
+      "text_color": "#132948",
+      "sublabel": ""
+    },
+    {
+      "id": "p2",
+      "label": "仅用冻结方案评价",
+      "x": 644,
+      "y": 416,
+      "width": 262,
+      "height": 77,
+      "shape": "rect",
+      "fill": "#fff6ef",
+      "stroke": "#B44820",
+      "text_color": "#132948",
+      "sublabel": ""
+    },
+    {
+      "id": "y2",
+      "label": "最终结果",
+      "x": 938,
+      "y": 416,
+      "width": 187,
+      "height": 77,
+      "shape": "rect",
+      "fill": "#fff6ef",
+      "stroke": "#B44820",
+      "text_color": "#132948",
+      "sublabel": ""
+    }
+  ],
+  "edges": [
+    {
+      "from": "raw",
+      "to": "x0",
+      "style": "solid",
+      "color": "#8092ad",
+      "thickness": 2
+    },
+    {
+      "from": "x0",
+      "to": "p0",
+      "style": "solid",
+      "color": "#214DA2",
+      "thickness": 2
+    },
+    {
+      "from": "p0",
+      "to": "y0",
+      "style": "solid",
+      "color": "#214DA2",
+      "thickness": 2
+    },
+    {
+      "from": "raw",
+      "to": "x1",
+      "style": "solid",
+      "color": "#8092ad",
+      "thickness": 2
+    },
+    {
+      "from": "x1",
+      "to": "p1",
+      "style": "solid",
+      "color": "#19767d",
+      "thickness": 2
+    },
+    {
+      "from": "p1",
+      "to": "y1",
+      "style": "solid",
+      "color": "#19767d",
+      "thickness": 2
+    },
+    {
+      "from": "y0",
+      "to": "p1",
+      "style": "dashed",
+      "color": "#8092ad",
+      "thickness": 2
+    },
+    {
+      "from": "raw",
+      "to": "x2",
+      "style": "solid",
+      "color": "#8092ad",
+      "thickness": 2
+    },
+    {
+      "from": "x2",
+      "to": "p2",
+      "style": "solid",
+      "color": "#B44820",
+      "thickness": 2
+    },
+    {
+      "from": "p2",
+      "to": "y2",
+      "style": "solid",
+      "color": "#B44820",
+      "thickness": 2
+    },
+    {
+      "from": "y1",
+      "to": "p2",
+      "style": "dashed",
+      "color": "#8092ad",
+      "thickness": 2
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 526" width="1080" height="526" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+  <rect width="1080" height="526" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow-default" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#555555"/>
+    </marker>
+    <marker id="arrow-c0" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#214DA2"/>
+    </marker>
+    <marker id="arrow-c1" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#19767d"/>
+    </marker>
+    <marker id="arrow-c2" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#B44820"/>
+    </marker>
+    <marker id="arrow-c3" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#8092ad"/>
+    </marker>
+  </defs>
+  <path d="M 226.2,221.0 L 306.4,172.5" stroke="#8092ad" stroke-width="2" fill="none" marker-end="url(#arrow-c3)"/>
+  <path d="M 445.0,134.0 L 513.0,134.0" stroke="#214DA2" stroke-width="2" fill="none" marker-end="url(#arrow-c0)"/>
+  <path d="M 775.0,134.0 L 844.5,134.0" stroke="#214DA2" stroke-width="2" fill="none" marker-end="url(#arrow-c0)"/>
+  <path d="M 229.0,275.0 L 295.0,275.0" stroke="#8092ad" stroke-width="2" fill="none" marker-end="url(#arrow-c3)"/>
+  <path d="M 445.0,275.0 L 513.0,275.0" stroke="#19767d" stroke-width="2" fill="none" marker-end="url(#arrow-c1)"/>
+  <path d="M 775.0,275.0 L 844.5,275.0" stroke="#19767d" stroke-width="2" fill="none" marker-end="url(#arrow-c1)"/>
+  <path d="M 857.7,172.5 L 724.3,236.5" stroke="#8092ad" stroke-width="2" fill="none" marker-end="url(#arrow-c3)" stroke-dasharray="8,4"/>
+  <path d="M 226.2,329.0 L 306.4,377.5" stroke="#8092ad" stroke-width="2" fill="none" marker-end="url(#arrow-c3)"/>
+  <path d="M 445.0,416.0 L 513.0,416.0" stroke="#B44820" stroke-width="2" fill="none" marker-end="url(#arrow-c2)"/>
+  <path d="M 775.0,416.0 L 844.5,416.0" stroke="#B44820" stroke-width="2" fill="none" marker-end="url(#arrow-c2)"/>
+  <path d="M 857.7,313.5 L 724.3,377.5" stroke="#8092ad" stroke-width="2" fill="none" marker-end="url(#arrow-c3)" stroke-dasharray="8,4"/>
+  <rect x="45.0" y="221.0" width="184.0" height="108.0" fill="#f5f7fc" stroke="#8092ad" stroke-width="2" rx="0"/>
+  <text x="137.0" y="270.2" font-size="25" fill="#132948" text-anchor="middle" font-weight="bold">原始记录</text>
+  <text x="137.0" y="297.2" font-size="22" fill="#405756" text-anchor="middle">按时间划分</text>
+  <rect x="295.0" y="95.5" width="150.0" height="77.0" fill="#f2f6ff" stroke="#214DA2" stroke-width="2" rx="0"/>
+  <text x="370.0" y="142.8" font-size="25" fill="#132948" text-anchor="middle" font-weight="bold">训练集</text>
+  <rect x="513.0" y="95.5" width="262.0" height="77.0" fill="#f2f6ff" stroke="#214DA2" stroke-width="2" rx="0"/>
+  <text x="644.0" y="142.8" font-size="25" fill="#132948" text-anchor="middle" font-weight="bold">拟合预处理与模型</text>
+  <rect x="844.5" y="95.5" width="187.0" height="77.0" fill="#f2f6ff" stroke="#214DA2" stroke-width="2" rx="0"/>
+  <text x="938.0" y="142.8" font-size="25" fill="#132948" text-anchor="middle" font-weight="bold">候选模型</text>
+  <rect x="295.0" y="236.5" width="150.0" height="77.0" fill="#edfaf8" stroke="#19767d" stroke-width="2" rx="0"/>
+  <text x="370.0" y="283.8" font-size="25" fill="#132948" text-anchor="middle" font-weight="bold">验证集</text>
+  <rect x="513.0" y="236.5" width="262.0" height="77.0" fill="#edfaf8" stroke="#19767d" stroke-width="2" rx="0"/>
+  <text x="644.0" y="283.8" font-size="25" fill="#132948" text-anchor="middle" font-weight="bold">比较参数与阈值</text>
+  <rect x="844.5" y="236.5" width="187.0" height="77.0" fill="#edfaf8" stroke="#19767d" stroke-width="2" rx="0"/>
+  <text x="938.0" y="283.8" font-size="25" fill="#132948" text-anchor="middle" font-weight="bold">冻结方案</text>
+  <rect x="295.0" y="377.5" width="150.0" height="77.0" fill="#fff6ef" stroke="#B44820" stroke-width="2" rx="0"/>
+  <text x="370.0" y="424.8" font-size="25" fill="#132948" text-anchor="middle" font-weight="bold">测试集</text>
+  <rect x="513.0" y="377.5" width="262.0" height="77.0" fill="#fff6ef" stroke="#B44820" stroke-width="2" rx="0"/>
+  <text x="644.0" y="424.8" font-size="25" fill="#132948" text-anchor="middle" font-weight="bold">仅用冻结方案评价</text>
+  <rect x="844.5" y="377.5" width="187.0" height="77.0" fill="#fff6ef" stroke="#B44820" stroke-width="2" rx="0"/>
+  <text x="938.0" y="424.8" font-size="25" fill="#132948" text-anchor="middle" font-weight="bold">最终结果</text>
+  <text x="48.0" y="51.0" font-size="22" fill="#2250BB" text-anchor="start">E</text>
+  <text x="165.0" y="52.0" font-size="27" fill="#122241" text-anchor="start">训练、选择与最终评价</text>
+  <text x="1034.0" y="51.0" font-size="18" fill="#415775" text-anchor="end">EXPERIMENT   /   DATA FLOW</text>
+  <text x="540.0" y="497.0" font-size="22" fill="#415775" text-anchor="middle">实线表示各阶段的数据流，虚线表示前一阶段交付的模型或配置。</text>
+</svg>

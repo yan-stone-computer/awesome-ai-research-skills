@@ -1,16 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="312" viewBox="0 0 1180 312"><title>保留数据和限定语的修改示例</title><g font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
-<rect x="0" y="0" width="1180" height="312" fill="#FAFAF6"/>
-<text x="48" y="49" font-size="18" fill="#11685F" font-weight="700" text-anchor="start" letter-spacing="2.6">FIG. 03     /     MANUSCRIPT REVISION</text>
-<text x="1132" y="49" font-size="17" fill="#516768" font-weight="500" text-anchor="end" letter-spacing="2.6">SEMANTIC REVIEW REQUIRED</text>
-<path d="M48 70 L1132 70" stroke="#153B3C" stroke-width="1.6" />
-<text x="48" y="124" font-size="21" fill="#AD452B" font-weight="700" text-anchor="start" >原稿</text>
-<text x="155" y="124" font-size="20" fill="#153B3C" font-weight="400" text-anchor="start" >值得注意的是，在 5 台设备上进行的测试中，候选模型的平均延迟为 18.4 ms，未达到 15 ms 的目标。</text>
-<text x="48" y="188" font-size="21" fill="#11685F" font-weight="700" text-anchor="start" >修改</text>
-<text x="155" y="188" font-size="20" fill="#153B3C" font-weight="400" text-anchor="start" >在 5 台设备上测试时，候选模型的平均延迟为 18.4 ms，未达到 15 ms 的目标。</text>
-<path d="M48 225 L1132 225" stroke="#C9D5CE" stroke-width="1" />
-<text x="48" y="274" font-size="20" fill="#516768" font-weight="500" text-anchor="start" >逐句复核</text>
-<text x="187" y="274" font-size="21" fill="#11685F" font-weight="700" text-anchor="start" >样本量   5</text>
-<text x="392" y="274" font-size="21" fill="#11685F" font-weight="700" text-anchor="start" >均值   18.4 ms</text>
-<text x="657" y="274" font-size="21" fill="#11685F" font-weight="700" text-anchor="start" >目标   15 ms</text>
-<text x="922" y="274" font-size="21" fill="#AD452B" font-weight="700" text-anchor="start" >结论   未达到</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="416" viewBox="0 0 1080 416"><title>方法与结果的保义润色示例</title><rect width="1080" height="416" fill="#ffffff"/>
+<g font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="44" y="54" font-size="20" font-weight="700" fill="#1e54bf" text-anchor="start" letter-spacing="2">FIG. 02</text>
+<text x="181" y="55" font-size="26" font-weight="700" fill="#10213e" text-anchor="start" >删去套话，保留限制</text>
+<text x="1036" y="54" font-size="18" font-weight="500" fill="#415775" text-anchor="end" letter-spacing="2">MANUSCRIPT   /   EDIT</text>
+<path d="M44 80 L1036 80" stroke="#d9e2ee" stroke-width="1.5" />
+<desc>值得注意的是，在 5 台设备上进行的测试中，候选模型的平均延迟为 18.4 ms，未达到 15 ms 的目标。
+在 5 台设备上测试时，候选模型的平均延迟为 18.4 ms，未达到 15 ms 的目标。</desc>
+<text x="46" y="147" font-size="26" font-weight="700" fill="#415775" text-anchor="start" >原稿</text>
+<text x="181" y="147" font-size="29" font-weight="400" fill="#b43f20" text-anchor="start" >值得注意的是，</text>
+<path d="M178 137 L389 137" stroke="#b43f20" stroke-width="2.2" />
+<text x="390" y="147" font-size="29" font-weight="400" fill="#10213e" text-anchor="start" >在 5 台设备上进行的测试中，</text>
+<text x="181" y="199" font-size="29" font-weight="400" fill="#10213e" text-anchor="start" >候选模型的平均延迟为 18.4 ms，未达到 15 ms 的目标。</text>
+<path d="M44 241 L1036 241" stroke="#d9e2ee" stroke-width="1.5" />
+<text x="46" y="309" font-size="26" font-weight="700" fill="#1e54bf" text-anchor="start" >修改稿</text>
+<text x="181" y="309" font-size="29" font-weight="400" fill="#10213e" text-anchor="start" >在 5 台设备上测试时，</text>
+<text x="181" y="361" font-size="29" font-weight="400" fill="#10213e" text-anchor="start" >候选模型的平均延迟为 18.4 ms，</text>
+<text x="611" y="361" font-size="29" font-weight="700" fill="#1e54bf" text-anchor="start" >未达到 15 ms 的目标。</text>
 </g></svg>

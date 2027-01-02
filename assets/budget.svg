@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="390" viewBox="0 0 1080 390"><title>每天两席的复核队列，模拟数据</title><rect width="1080" height="390" fill="#ffffff"/>
+<g font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="44" y="54" font-size="20" font-weight="700" fill="#1e54bf" text-anchor="start" letter-spacing="2">FIG. 03</text>
+<text x="181" y="55" font-size="26" font-weight="700" fill="#10213e" text-anchor="start" >同一天，同一批记录，两种决策</text>
+<text x="1036" y="54" font-size="18" font-weight="500" fill="#415775" text-anchor="end" letter-spacing="2">DAILY BUDGET   /   2</text>
+<path d="M44 80 L1036 80" stroke="#d9e2ee" stroke-width="1.5" />
+<text x="400" y="135" font-size="23" font-weight="500" fill="#415775" text-anchor="middle" >a  ·  0.9</text>
+<text x="533" y="135" font-size="23" font-weight="500" fill="#415775" text-anchor="middle" >b  ·  0.8</text>
+<text x="666" y="135" font-size="23" font-weight="500" fill="#415775" text-anchor="middle" >c  ·  0.8</text>
+<text x="799" y="135" font-size="23" font-weight="500" fill="#415775" text-anchor="middle" >d  ·  0.0</text>
+<text x="47" y="200" font-size="26" font-weight="700" fill="#10213e" text-anchor="start" >排名前 2</text>
+<circle cx="400" cy="192" r="26" fill="#1e54bf" stroke="#1e54bf" stroke-width="1"/>
+<text x="400" y="200" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" >+</text>
+<circle cx="533" cy="192" r="26" fill="#1e54bf" stroke="#1e54bf" stroke-width="1"/>
+<text x="533" y="200" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" >−</text>
+<circle cx="666" cy="192" r="26" fill="#e6ebf3" stroke="#e6ebf3" stroke-width="1"/>
+<text x="666" y="200" font-size="28" font-weight="700" fill="#415775" text-anchor="middle" >+</text>
+<circle cx="799" cy="192" r="26" fill="#e6ebf3" stroke="#e6ebf3" stroke-width="1"/>
+<text x="799" y="200" font-size="28" font-weight="700" fill="#415775" text-anchor="middle" >+</text>
+<text x="1034" y="200" font-size="25" font-weight="700" fill="#1e54bf" text-anchor="end" >命中 1 件</text>
+<text x="47" y="281" font-size="26" font-weight="700" fill="#10213e" text-anchor="start" >分数 ≥ 0.8</text>
+<circle cx="400" cy="273" r="26" fill="#1e54bf" stroke="#1e54bf" stroke-width="1"/>
+<text x="400" y="281" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" >+</text>
+<circle cx="533" cy="273" r="26" fill="#1e54bf" stroke="#1e54bf" stroke-width="1"/>
+<text x="533" y="281" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" >−</text>
+<circle cx="666" cy="273" r="26" fill="#b43f20" stroke="#b43f20" stroke-width="1"/>
+<text x="666" y="281" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" >+</text>
+<circle cx="799" cy="273" r="26" fill="#e6ebf3" stroke="#e6ebf3" stroke-width="1"/>
+<text x="799" y="281" font-size="28" font-weight="700" fill="#415775" text-anchor="middle" >+</text>
+<text x="1034" y="281" font-size="25" font-weight="700" fill="#b43f20" text-anchor="end" >超额 1 件</text>
+<path d="M44 328 L1036 328" stroke="#d9e2ee" stroke-width="1.5" />
+<text x="44" y="367" font-size="21" font-weight="400" fill="#415775" text-anchor="start" >+  正例       −  负例</text>
+<circle cx="566" cy="359" r="10" fill="#1e54bf" stroke="#1e54bf" stroke-width="1"/>
+<text x="587" y="366" font-size="21" font-weight="400" fill="#415775" text-anchor="start" >入选</text>
+<circle cx="733" cy="359" r="10" fill="#b43f20" stroke="#b43f20" stroke-width="1"/>
+<text x="754" y="366" font-size="21" font-weight="400" fill="#415775" text-anchor="start" >超额</text>
+<circle cx="900" cy="359" r="10" fill="#e6ebf3" stroke="#e6ebf3" stroke-width="1"/>
+<text x="921" y="366" font-size="21" font-weight="400" fill="#415775" text-anchor="start" >未入选</text>
+</g></svg>

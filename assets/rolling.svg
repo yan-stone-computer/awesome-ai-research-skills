@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="462" viewBox="0 0 1080 462"><title>按时间分折的滚动验证示意</title><rect width="1080" height="462" fill="#ffffff"/>
+<g font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="44" y="54" font-size="20" font-weight="700" fill="#1e54bf" text-anchor="start" letter-spacing="2">D</text>
+<text x="181" y="55" font-size="26" font-weight="700" fill="#10213e" text-anchor="start" >滚动验证如何隔离未来数据？</text>
+<text x="1036" y="54" font-size="18" font-weight="500" fill="#415775" text-anchor="end" letter-spacing="2">ILLUSTRATION   /   TIME</text>
+<path d="M44 80 L1036 80" stroke="#d9e2ee" stroke-width="1.5" />
+<text x="233" y="134" font-size="22" font-weight="500" fill="#415775" text-anchor="middle" >T1</text>
+<text x="314" y="134" font-size="22" font-weight="500" fill="#415775" text-anchor="middle" >T2</text>
+<text x="395" y="134" font-size="22" font-weight="500" fill="#415775" text-anchor="middle" >T3</text>
+<text x="476" y="134" font-size="22" font-weight="500" fill="#415775" text-anchor="middle" >T4</text>
+<text x="557" y="134" font-size="22" font-weight="500" fill="#415775" text-anchor="middle" >T5</text>
+<text x="638" y="134" font-size="22" font-weight="500" fill="#415775" text-anchor="middle" >T6</text>
+<text x="719" y="134" font-size="22" font-weight="500" fill="#415775" text-anchor="middle" >T7</text>
+<text x="800" y="134" font-size="22" font-weight="500" fill="#415775" text-anchor="middle" >T8</text>
+<text x="881" y="134" font-size="22" font-weight="500" fill="#415775" text-anchor="middle" >T9</text>
+<text x="962" y="134" font-size="22" font-weight="500" fill="#415775" text-anchor="middle" >T10</text>
+<text x="46" y="197" font-size="25" font-weight="600" fill="#10213e" text-anchor="start" >第 1 折</text>
+<rect x="195" y="163" width="76" height="50" fill="#1e54bf"/>
+<rect x="276" y="163" width="76" height="50" fill="#1e54bf"/>
+<rect x="357" y="163" width="76" height="50" fill="#1e54bf"/>
+<rect x="438" y="163" width="76" height="50" fill="#70cdd4"/>
+<rect x="519" y="163" width="76" height="50" fill="#e2e7f1"/>
+<path d="M523 205 L535 171" stroke="#8993a9" stroke-width="1.6" />
+<path d="M537 205 L549 171" stroke="#8993a9" stroke-width="1.6" />
+<path d="M551 205 L563 171" stroke="#8993a9" stroke-width="1.6" />
+<path d="M565 205 L577 171" stroke="#8993a9" stroke-width="1.6" />
+<path d="M579 205 L591 171" stroke="#8993a9" stroke-width="1.6" />
+<rect x="600" y="163" width="76" height="50" fill="#d4613e"/>
+<rect x="681" y="163" width="76" height="50" fill="#f5f7fb"/>
+<rect x="762" y="163" width="76" height="50" fill="#f5f7fb"/>
+<rect x="843" y="163" width="76" height="50" fill="#f5f7fb"/>
+<rect x="924" y="163" width="76" height="50" fill="#f5f7fb"/>
+<text x="46" y="266" font-size="25" font-weight="600" fill="#10213e" text-anchor="start" >第 2 折</text>
+<rect x="195" y="232" width="76" height="50" fill="#1e54bf"/>
+<rect x="276" y="232" width="76" height="50" fill="#1e54bf"/>
+<rect x="357" y="232" width="76" height="50" fill="#1e54bf"/>
+<rect x="438" y="232" width="76" height="50" fill="#1e54bf"/>
+<rect x="519" y="232" width="76" height="50" fill="#1e54bf"/>
+<rect x="600" y="232" width="76" height="50" fill="#70cdd4"/>
+<rect x="681" y="232" width="76" height="50" fill="#e2e7f1"/>
+<path d="M685 274 L697 240" stroke="#8993a9" stroke-width="1.6" />
+<path d="M699 274 L711 240" stroke="#8993a9" stroke-width="1.6" />
+<path d="M713 274 L725 240" stroke="#8993a9" stroke-width="1.6" />
+<path d="M727 274 L739 240" stroke="#8993a9" stroke-width="1.6" />
+<path d="M741 274 L753 240" stroke="#8993a9" stroke-width="1.6" />
+<rect x="762" y="232" width="76" height="50" fill="#d4613e"/>
+<rect x="843" y="232" width="76" height="50" fill="#f5f7fb"/>
+<rect x="924" y="232" width="76" height="50" fill="#f5f7fb"/>
+<text x="46" y="335" font-size="25" font-weight="600" fill="#10213e" text-anchor="start" >第 3 折</text>
+<rect x="195" y="301" width="76" height="50" fill="#1e54bf"/>
+<rect x="276" y="301" width="76" height="50" fill="#1e54bf"/>
+<rect x="357" y="301" width="76" height="50" fill="#1e54bf"/>
+<rect x="438" y="301" width="76" height="50" fill="#1e54bf"/>
+<rect x="519" y="301" width="76" height="50" fill="#1e54bf"/>
+<rect x="600" y="301" width="76" height="50" fill="#1e54bf"/>
+<rect x="681" y="301" width="76" height="50" fill="#1e54bf"/>
+<rect x="762" y="301" width="76" height="50" fill="#70cdd4"/>
+<rect x="843" y="301" width="76" height="50" fill="#e2e7f1"/>
+<path d="M847 343 L859 309" stroke="#8993a9" stroke-width="1.6" />
+<path d="M861 343 L873 309" stroke="#8993a9" stroke-width="1.6" />
+<path d="M875 343 L887 309" stroke="#8993a9" stroke-width="1.6" />
+<path d="M889 343 L901 309" stroke="#8993a9" stroke-width="1.6" />
+<path d="M903 343 L915 309" stroke="#8993a9" stroke-width="1.6" />
+<rect x="924" y="301" width="76" height="50" fill="#d4613e"/>
+<rect x="78" y="404" width="31" height="21" fill="#1e54bf"/>
+<text x="125" y="423" font-size="23" font-weight="400" fill="#10213e" text-anchor="start" >训练</text>
+<rect x="272" y="404" width="31" height="21" fill="#70cdd4"/>
+<text x="319" y="423" font-size="23" font-weight="400" fill="#10213e" text-anchor="start" >验证</text>
+<rect x="466" y="404" width="31" height="21" fill="#e2e7f1"/>
+<text x="513" y="423" font-size="23" font-weight="400" fill="#10213e" text-anchor="start" >间隔</text>
+<rect x="660" y="404" width="31" height="21" fill="#d4613e"/>
+<text x="707" y="423" font-size="23" font-weight="400" fill="#10213e" text-anchor="start" >测试</text>
+<rect x="854" y="404" width="31" height="21" fill="#f5f7fb"/>
+<text x="901" y="423" font-size="23" font-weight="400" fill="#10213e" text-anchor="start" >未来</text>
+</g></svg>

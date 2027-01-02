@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="573" viewBox="0 0 1080 573"><title>各阶段星数分位数</title><rect width="1080" height="573" fill="#ffffff"/>
+<g font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="44" y="54" font-size="20" font-weight="700" fill="#1e54bf" text-anchor="start" letter-spacing="2">C</text>
+<text x="181" y="55" font-size="26" font-weight="700" fill="#10213e" text-anchor="start" >星数中位数接近，分布有多宽？</text>
+<text x="1036" y="54" font-size="18" font-weight="500" fill="#415775" text-anchor="end" letter-spacing="2">GITHUB   ·   STARS</text>
+<path d="M44 80 L1036 80" stroke="#d9e2ee" stroke-width="1.5" />
+<path d="M144 123 L144 435" stroke="#d9e2ee" stroke-width="1.5" />
+<text x="144" y="473" font-size="22" font-weight="400" fill="#415775" text-anchor="middle" >500</text>
+<path d="M328.17705767516827 123 L328.17705767516827 435" stroke="#d9e2ee" stroke-width="1.5" />
+<text x="328.17705767516827" y="473" font-size="22" font-weight="400" fill="#415775" text-anchor="middle" >1,000</text>
+<path d="M512.3541153503365 123 L512.3541153503365 435" stroke="#d9e2ee" stroke-width="1.5" />
+<text x="512.3541153503365" y="473" font-size="22" font-weight="400" fill="#415775" text-anchor="middle" >2,000</text>
+<path d="M755.8229423248318 123 L755.8229423248318 435" stroke="#d9e2ee" stroke-width="1.5" />
+<text x="755.8229423248318" y="473" font-size="22" font-weight="400" fill="#415775" text-anchor="middle" >5,000</text>
+<path d="M940 123 L940 435" stroke="#d9e2ee" stroke-width="1.5" />
+<text x="940" y="473" font-size="22" font-weight="400" fill="#415775" text-anchor="middle" >10,000</text>
+<text x="50" y="159" font-size="24" font-weight="600" fill="#10213e" text-anchor="start" >分析</text>
+<path d="M178.6291640309651 151 L828.0180699670682 151" stroke="#1e54bf" stroke-width="2.1" />
+<path d="M178.6291640309651 143 L178.6291640309651 159" stroke="#1e54bf" stroke-width="2.1" />
+<path d="M828.0180699670682 143 L828.0180699670682 159" stroke="#1e54bf" stroke-width="2.1" />
+<rect x="232.45381708399657" y="141" width="350.02192786201306" height="20" fill="#aecdfa"/>
+<circle cx="372.6060958392794" cy="151" r="9" fill="#1e54bf" stroke="#ffffff" stroke-width="2"/>
+<text x="50" y="210" font-size="24" font-weight="600" fill="#10213e" text-anchor="start" >实验</text>
+<path d="M187.52832093633623 202 L884.7493700583155 202" stroke="#1e54bf" stroke-width="2.1" />
+<path d="M187.52832093633623 194 L187.52832093633623 210" stroke="#1e54bf" stroke-width="2.1" />
+<path d="M884.7493700583155 194 L884.7493700583155 210" stroke="#1e54bf" stroke-width="2.1" />
+<rect x="253.06191851025488" y="192" width="366.82951080870015" height="20" fill="#aecdfa"/>
+<circle cx="393.56290864595513" cy="202" r="9" fill="#1e54bf" stroke="#ffffff" stroke-width="2"/>
+<text x="50" y="261" font-size="24" font-weight="600" fill="#10213e" text-anchor="start" >研究</text>
+<path d="M179.7928311608489 253 L861.5467750341941 253" stroke="#1e54bf" stroke-width="2.1" />
+<path d="M179.7928311608489 245 L179.7928311608489 261" stroke="#1e54bf" stroke-width="2.1" />
+<path d="M861.5467750341941 245 L861.5467750341941 261" stroke="#1e54bf" stroke-width="2.1" />
+<rect x="241.25859333521103" y="243" width="354.4774866951592" height="20" fill="#aecdfa"/>
+<circle cx="380.90506297084187" cy="253" r="9" fill="#1e54bf" stroke="#ffffff" stroke-width="2"/>
+<text x="50" y="312" font-size="24" font-weight="600" fill="#10213e" text-anchor="start" >审查</text>
+<path d="M181.41345071316593 304 L924.3633996409983 304" stroke="#b43f20" stroke-width="2.1" />
+<path d="M181.41345071316593 296 L181.41345071316593 312" stroke="#b43f20" stroke-width="2.1" />
+<path d="M924.3633996409983 296 L924.3633996409983 312" stroke="#b43f20" stroke-width="2.1" />
+<rect x="246.54927859908656" y="294" width="422.7418761376378" height="20" fill="#f5cfb9"/>
+<circle cx="408.7043761621147" cy="304" r="9" fill="#b43f20" stroke="#ffffff" stroke-width="2"/>
+<text x="50" y="363" font-size="24" font-weight="600" fill="#10213e" text-anchor="start" >写作</text>
+<path d="M178.2089931712453 355 L819.8466274068253 355" stroke="#1e54bf" stroke-width="2.1" />
+<path d="M178.2089931712453 347 L178.2089931712453 363" stroke="#1e54bf" stroke-width="2.1" />
+<path d="M819.8466274068253 347 L819.8466274068253 363" stroke="#1e54bf" stroke-width="2.1" />
+<rect x="236.89267361071904" y="345" width="342.2200793454766" height="20" fill="#aecdfa"/>
+<circle cx="376.7326506033888" cy="355" r="9" fill="#1e54bf" stroke="#ffffff" stroke-width="2"/>
+<text x="50" y="414" font-size="24" font-weight="600" fill="#10213e" text-anchor="start" >文献</text>
+<path d="M179.7928311608489 406 L837.6696490616796 406" stroke="#1e54bf" stroke-width="2.1" />
+<path d="M179.7928311608489 398 L179.7928311608489 414" stroke="#1e54bf" stroke-width="2.1" />
+<path d="M837.6696490616796 398 L837.6696490616796 414" stroke="#1e54bf" stroke-width="2.1" />
+<rect x="238.75928703182285" y="396" width="353.4344114264113" height="20" fill="#aecdfa"/>
+<circle cx="390.00748954450097" cy="406" r="9" fill="#1e54bf" stroke="#ffffff" stroke-width="2"/>
+<path d="M52 524 L104 524" stroke="#1e54bf" stroke-width="2.5" />
+<text x="120" y="532" font-size="22" font-weight="400" fill="#415775" text-anchor="start" >P10 至 P90</text>
+<rect x="350" y="514" width="52" height="20" fill="#aecdfa"/>
+<text x="420" y="532" font-size="22" font-weight="400" fill="#415775" text-anchor="start" >中间 50%</text>
+<circle cx="637" cy="524" r="8" fill="#1e54bf" stroke="#1e54bf" stroke-width="1"/>
+<text x="660" y="532" font-size="22" font-weight="400" fill="#415775" text-anchor="start" >中位数</text>
+<text x="1030" y="532" font-size="21" font-weight="400" fill="#415775" text-anchor="end" >横轴为对数刻度</text>
+</g></svg>

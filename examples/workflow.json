@@ -1,197 +1,204 @@
 {
-  "title": "Research workflow",
+  "title": "Research workflow and review artifacts",
   "canvas": {
-    "width": 1180,
-    "height": 498
+    "width": 1080,
+    "height": 362
   },
   "style": {
-    "font_size": 23,
-    "font_family": "Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif",
-    "bg_color": "#F6F6EF",
+    "font_family": "Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif",
+    "font_size": 29,
+    "bg_color": "#FFFFFF",
     "palette": [
-      "#11685F",
-      "#B74C2E"
+      "#224ca6",
+      "#8A9BAF"
     ]
   },
   "nodes": [
     {
-      "id": "n0",
-      "x": 158,
-      "y": 181,
-      "width": 226,
-      "height": 114,
-      "label": "研究问题",
-      "sublabel": "反例与检索记录",
-      "stroke": "#11685F",
-      "fill": "#E2F1EA",
-      "text_color": "#123939"
+      "id": "s0",
+      "label": "提出问题",
+      "sublabel": "文献与反例",
+      "x": 150,
+      "y": 141,
+      "width": 208,
+      "height": 108,
+      "shape": "rect",
+      "fill": "#F3F7FF",
+      "stroke": "#2851A5",
+      "text_color": "#142B54"
     },
     {
       "id": "m0",
-      "x": 158,
-      "y": 335,
-      "width": 226,
-      "height": 64,
-      "label": "问题与证据缺口",
-      "font_size": 19,
-      "stroke": "#153C3B",
-      "fill": "#153C3B",
-      "text_color": "#FFFFFF"
+      "label": "可证伪假设",
+      "x": 150,
+      "y": 285,
+      "width": 208,
+      "height": 68,
+      "shape": "rect",
+      "font_size": 24,
+      "fill": "#FFFFFF",
+      "stroke": "#8A9BAF",
+      "text_color": "#334762"
     },
     {
-      "id": "n1",
-      "x": 446,
-      "y": 181,
-      "width": 226,
-      "height": 114,
+      "id": "s1",
       "label": "实验复现",
-      "sublabel": "代码与原始数据",
-      "stroke": "#11685F",
-      "fill": "#E2F1EA",
-      "text_color": "#123939"
+      "sublabel": "划分与复算",
+      "x": 410,
+      "y": 141,
+      "width": 208,
+      "height": 108,
+      "shape": "rect",
+      "fill": "#F3F7FF",
+      "stroke": "#2851A5",
+      "text_color": "#142B54"
     },
     {
       "id": "m1",
-      "x": 446,
-      "y": 335,
-      "width": 226,
-      "height": 64,
-      "label": "数据划分与复算",
-      "font_size": 19,
-      "stroke": "#153C3B",
-      "fill": "#153C3B",
-      "text_color": "#FFFFFF"
+      "label": "代码与日志",
+      "x": 410,
+      "y": 285,
+      "width": 208,
+      "height": 68,
+      "shape": "rect",
+      "font_size": 24,
+      "fill": "#FFFFFF",
+      "stroke": "#8A9BAF",
+      "text_color": "#334762"
     },
     {
-      "id": "n2",
-      "x": 734,
-      "y": 181,
-      "width": 226,
-      "height": 114,
-      "label": "写作与绘图",
-      "sublabel": "图表与引文定位",
-      "stroke": "#11685F",
-      "fill": "#E2F1EA",
-      "text_color": "#123939"
+      "id": "s2",
+      "label": "撰写论文",
+      "sublabel": "图表与引文",
+      "x": 670,
+      "y": 141,
+      "width": 208,
+      "height": 108,
+      "shape": "rect",
+      "fill": "#F3F7FF",
+      "stroke": "#2851A5",
+      "text_color": "#142B54"
     },
     {
       "id": "m2",
-      "x": 734,
-      "y": 335,
-      "width": 226,
-      "height": 64,
-      "label": "原意与数字核对",
-      "font_size": 19,
-      "stroke": "#153C3B",
-      "fill": "#153C3B",
-      "text_color": "#FFFFFF"
+      "label": "主张与证据",
+      "x": 670,
+      "y": 285,
+      "width": 208,
+      "height": 68,
+      "shape": "rect",
+      "font_size": 24,
+      "fill": "#FFFFFF",
+      "stroke": "#8A9BAF",
+      "text_color": "#334762"
     },
     {
-      "id": "n3",
-      "x": 1022,
-      "y": 181,
-      "width": 226,
-      "height": 114,
-      "label": "独立评审",
-      "sublabel": "问题与复验记录",
-      "stroke": "#B74C2E",
-      "fill": "#FFE8D8",
-      "text_color": "#123939"
+      "id": "s3",
+      "label": "交叉评审",
+      "sublabel": "质疑与复验",
+      "x": 930,
+      "y": 141,
+      "width": 208,
+      "height": 108,
+      "shape": "rect",
+      "fill": "#F3F7FF",
+      "stroke": "#2851A5",
+      "text_color": "#142B54"
     },
     {
       "id": "m3",
-      "x": 1022,
-      "y": 335,
-      "width": 226,
-      "height": 64,
-      "label": "定位受影响主张",
-      "font_size": 19,
-      "stroke": "#153C3B",
-      "fill": "#153C3B",
-      "text_color": "#FFFFFF"
+      "label": "返修记录",
+      "x": 930,
+      "y": 285,
+      "width": 208,
+      "height": 68,
+      "shape": "rect",
+      "font_size": 24,
+      "fill": "#FFFFFF",
+      "stroke": "#8A9BAF",
+      "text_color": "#334762"
     }
   ],
   "edges": [
     {
-      "from": "n0",
+      "from": "s0",
       "to": "m0",
       "style": "dashed",
-      "color": "#11685F"
+      "thickness": 2,
+      "color": "#8A9BAF"
     },
     {
-      "from": "n0",
-      "to": "n1",
-      "color": "#11685F"
+      "from": "s0",
+      "to": "s1",
+      "color": "#224ca6",
+      "thickness": 2
     },
     {
-      "from": "n1",
+      "from": "s1",
       "to": "m1",
       "style": "dashed",
-      "color": "#11685F"
+      "thickness": 2,
+      "color": "#8A9BAF"
     },
     {
-      "from": "n1",
-      "to": "n2",
-      "color": "#11685F"
+      "from": "s1",
+      "to": "s2",
+      "color": "#224ca6",
+      "thickness": 2
     },
     {
-      "from": "n2",
+      "from": "s2",
       "to": "m2",
       "style": "dashed",
-      "color": "#11685F"
+      "thickness": 2,
+      "color": "#8A9BAF"
     },
     {
-      "from": "n2",
-      "to": "n3",
-      "color": "#11685F"
+      "from": "s2",
+      "to": "s3",
+      "color": "#224ca6",
+      "thickness": 2
     },
     {
-      "from": "n3",
+      "from": "s3",
       "to": "m3",
       "style": "dashed",
-      "color": "#11685F"
+      "thickness": 2,
+      "color": "#8A9BAF"
     }
   ],
   "labels": [
     {
-      "text": "01   FRAME",
-      "x": 158,
-      "y": 94,
-      "font_size": 18,
-      "color": "#11685F",
-      "anchor": "middle"
+      "x": 150,
+      "y": 57,
+      "font_size": 19,
+      "anchor": "middle",
+      "color": "#214AAB",
+      "text": "01   /   FRAME"
     },
     {
-      "text": "02   BUILD",
-      "x": 446,
-      "y": 94,
-      "font_size": 18,
-      "color": "#11685F",
-      "anchor": "middle"
+      "x": 410,
+      "y": 57,
+      "font_size": 19,
+      "anchor": "middle",
+      "color": "#214AAB",
+      "text": "02   /   BUILD"
     },
     {
-      "text": "03   COMMUNICATE",
-      "x": 734,
-      "y": 94,
-      "font_size": 18,
-      "color": "#11685F",
-      "anchor": "middle"
+      "x": 670,
+      "y": 57,
+      "font_size": 19,
+      "anchor": "middle",
+      "color": "#214AAB",
+      "text": "03   /   COMMUNICATE"
     },
     {
-      "text": "04   CHALLENGE",
-      "x": 1022,
-      "y": 94,
-      "font_size": 18,
-      "color": "#11685F",
-      "anchor": "middle"
-    },
-    {
-      "text": "EVIDENCE LEDGER     /     证据账本贯穿各阶段，修正后回查关联的图、表和正文",
-      "x": 590,
-      "y": 444,
-      "font_size": 22,
-      "color": "#103E39",
-      "anchor": "middle"
+      "x": 930,
+      "y": 57,
+      "font_size": 19,
+      "anchor": "middle",
+      "color": "#214AAB",
+      "text": "04   /   CHALLENGE"
     }
   ]
 }
